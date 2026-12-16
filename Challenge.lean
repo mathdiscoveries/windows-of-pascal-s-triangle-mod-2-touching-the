@@ -66,7 +66,7 @@ theorem pascalWindow_worst_case_delay_upper (j r c : ℕ) (hj : 1 ≤ j)
     (hbad : ¬ IsGoodOffsetPair r c) (hr : r ≤ 2 ^ j) (hc : c ≤ 2 ^ j) :
     ∃ n : ℕ, 1 ≤ n ∧ n ≤ 5 * 2 ^ j - 1 ∧ ¬ HasGF4Spectrum (pascalWindow r c n) := by sorry
 
-/-- Sharpness of `5 * 2^j - 1`: `(2, 2^j)` and `(2^j, 2)` pass for all `1 ≤ n < 5 * 2^j - 1` and fail at `5 * 2^j - 1`. -/
+/-- Sharpness of `5 * 2^j - 1` on `[0, 2^j]^2` (for integers `j ≥ 1`): `(2, 2^j)` and `(2^j, 2)` pass for all `1 ≤ n < 5 * 2^j - 1` and fail at `5 * 2^j - 1`. -/
 theorem pascalWindow_worst_case_delay_sharp (j r c : ℕ) (hj : 1 ≤ j)
     (hrc : (r = 2 ∧ c = 2 ^ j) ∨ (r = 2 ^ j ∧ c = 2)) :
     (∀ n : ℕ, 1 ≤ n → n < 5 * 2 ^ j - 1 → HasGF4Spectrum (pascalWindow r c n)) ∧

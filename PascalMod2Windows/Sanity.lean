@@ -12,10 +12,10 @@ public import PascalMod2Windows
 
 Generated and checked by AI systems.
 
-Independently calibrates all 3 public definitions (`pascalWindow`, `HasGF4Spectrum`,
-`IsGoodOffsetPair`) on separate affirmative and negative test cases and supplies explicit
-hypothesis-satisfiability witnesses and binder-inhabitation checks for every binder-bearing
-theorem in `comparator.json`.
+Calibrates all 3 public definitions (`pascalWindow`, `HasGF4Spectrum`,
+`IsGoodOffsetPair`) on affirmative and negative examples derived from the proved library
+and supplies explicit hypothesis-satisfiability witnesses and binder-inhabitation checks
+for every binder-bearing theorem in `comparator.json`.
 -/
 
 @[expose] public section

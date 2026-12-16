@@ -9,14 +9,14 @@ public import PascalMod2Windows.Bordering
 public import PascalMod2Windows.Witnesses
 
 /-!
-# Complete Offset Classification and Exact `5 * 2^j - 1` Delay Bound (`PascalMod2Windows.Classification`)
+# Complete Offset Classification and Exact `5 * 2^j - 1` Delay Bound on `[0, 2^j]^2` (`j ≥ 1`) (`PascalMod2Windows.Classification`)
 
 Generated and checked by AI systems.
 
 Proves:
 1. Complete offset classification `pascalWindow_classification_iff`.
-2. Dyadic worst-case delay upper bound `pascalWindow_worst_case_delay_upper`.
-3. Sharpness of `5 * 2^j - 1` at `(2, 2^j)` and `(2^j, 2)`: `pascalWindow_worst_case_delay_sharp`.
+2. Dyadic worst-case delay upper bound `pascalWindow_worst_case_delay_upper` on `[0, 2^j]^2` (`j ≥ 1`).
+3. Sharpness of `5 * 2^j - 1` on `[0, 2^j]^2` (for `j ≥ 1`) at `(2, 2^j)` and `(2^j, 2)`: `pascalWindow_worst_case_delay_sharp`.
 -/
 
 @[expose] public section
@@ -598,7 +598,7 @@ theorem pascalWindow_classification_iff (r c : ℕ) :
   · intro hgood n _
     exact pascalWindow_good_hasGF4Spectrum hgood n
 
-/-! ## Section 4: Sharpness of `5 * 2^j - 1` at `(2, 2^j)` and `(2^j, 2)` -/
+/-! ## Section 4: Sharpness of `5 * 2^j - 1` on `[0, 2^j]^2` (`j ≥ 1`) at `(2, 2^j)` and `(2^j, 2)` -/
 
 lemma countBit0Interval_one_two (n : ℕ) :
     countBit0Interval 1 2 n = 2 * (n / 4) + (n % 4 - 2) := by
@@ -669,7 +669,7 @@ lemma pascalWindow_worst_case_delay_sharp_aux (j : ℕ) (hj : 1 ≤ j) :
         rw [hsz_eq]
         exact ih_fail
 
-/-- Sharpness of `5 * 2^j - 1`: `(2, 2^j)` and `(2^j, 2)` pass for all `1 ≤ n < 5 * 2^j - 1` and fail at `5 * 2^j - 1`. -/
+/-- Sharpness of `5 * 2^j - 1` on `[0, 2^j]^2` (for integers `j ≥ 1`): `(2, 2^j)` and `(2^j, 2)` pass for all `1 ≤ n < 5 * 2^j - 1` and fail at `5 * 2^j - 1`. -/
 theorem pascalWindow_worst_case_delay_sharp (j r c : ℕ) (hj : 1 ≤ j)
     (hrc : (r = 2 ∧ c = 2 ^ j) ∨ (r = 2 ^ j ∧ c = 2)) :
     (∀ n : ℕ, 1 ≤ n → n < 5 * 2 ^ j - 1 → HasGF4Spectrum (pascalWindow r c n)) ∧

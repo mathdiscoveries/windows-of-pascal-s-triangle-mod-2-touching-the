@@ -2,7 +2,7 @@
   "schema_version": 2,
   "target": "PascalMod2Windows",
   "spec_module": "Challenge",
-  "sources_sha256": "f959ae4285b79509e4650c97e2def57a471177aefafc3ef76bbb1e70f4d96a33",
+  "sources_sha256": "595c61b92ecaa0b62ea1324615f2023b8bae396d282da2d17b56a698c016c271",
   "verdict": "PASS",
   "blocking_reds": 0,
   "discipline": "pure-math",
