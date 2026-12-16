@@ -1,0 +1,23 @@
+name = "pascal_mod2_windows"
+version = "0.1.0"
+defaultTargets = ["PascalMod2Windows", "PascalMod2Windows.Sanity", "Challenge", "Solution"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "PascalMod2Windows"
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]

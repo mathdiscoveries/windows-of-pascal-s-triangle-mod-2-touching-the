@@ -1,0 +1,129 @@
+{
+  "schema_version": 2,
+  "target": "PascalMod2Windows",
+  "spec_module": "Challenge",
+  "sources_sha256": "f959ae4285b79509e4650c97e2def57a471177aefafc3ef76bbb1e70f4d96a33",
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "discipline": "pure-math",
+  "open_problems": [],
+  "external_hypotheses": [],
+  "scope": {
+    "axiom_reports": 177,
+    "specification_definitions": 3,
+    "compared_theorems": 9,
+    "supporting": 168,
+    "note": "3 specification definitions and 9 compared theorems audited from the kernel packet; 168 supporting library declarations and proof bodies withheld from this automated assessment."
+  },
+  "out_of_scope_note": "None — all 9 claims in the informal claim ledger are compared theorems in Challenge.lean with zero external hypotheses.",
+  "claims": [
+    {
+      "claim_id": "C1",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd` (Lucas Mod-2 Binomial Equivalence):** For all `r, c, n` and `0 <= i, j < n`, the `(i, j)` entry of `M_{r,c}(n)` equals `1` in `GF(2)` if and only if the binomial coefficient `C(i + j + r + c, i + r)` is odd.",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd",
+      "lean_statement_sha256": "cb6e8cb571081e3cae10eb38ec61b391938cc57caa890c435f236d923b0ef2a9",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_pascalWindow_entry_eq_one_iff_choose_odd_nonvacuous"
+    },
+    {
+      "claim_id": "C2",
+      "informal_statement": "**`PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4` (Algebraic Field-Extension Equivalence):** For every `n x n` matrix `M` over `GF(2)`, its characteristic polynomial factors as `X^a * (X + 1)^b * (X^2 + X + 1)^d` if and only if every root `alpha` of `charpoly(M)` in every field extension `K` of `GF(2)` satisfies `alpha^4 = alpha` (i.e., lies in `GF(4)`).",
+      "lean_theorem": "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4",
+      "lean_statement_sha256": "bdc0b24fe1d47fa07b3ae2391500361bd0978b736808f4e4b6b7bd74880736a6",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_hasGF4Spectrum_iff_roots_in_GF4_nonvacuous"
+    },
+    {
+      "claim_id": "C3",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum` (Unshifted Corner — Bacher–Chapman 2004, Theorem 1.4, Proved Directly in Lean):** For every `n >= 0`, the unshifted Pascal mod-2 matrix `M_{0,0}(n)` has spectrum in `GF(4)`. (Proved completely from scratch in pure-kernel Lean 4 without external hypotheses.)",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum",
+      "lean_statement_sha256": "9db329e78a7850e415acae1e12fea3e63e70eb0a989f872ffe8766f34d4c6186",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_pascalWindow_zero_zero_hasGF4Spectrum_nonvacuous"
+    },
+    {
+      "claim_id": "C4",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum` (Boundary Theorem):** For all `r, c, n >= 0`, if `r <= 1` or `c <= 1`, then `M_{r,c}(n)` has spectrum in `GF(4)` (its characteristic polynomial over `GF(2)` factors as `X^a * (X + 1)^b * (X^2 + X + 1)^d`).",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum",
+      "lean_statement_sha256": "1263ec9db95c4a45436c03869ae430a44785ea76e1d218846d542c9e0ffc906a",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_pascalWindow_boundary_hasGF4Spectrum_nonvacuous"
+    },
+    {
+      "claim_id": "C5",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent` (Zero-Edge Invertibility and Nilpotence):** For all `r, c, n >= 0`, if `r = 0` or `c = 0`, then `det(M_{r,c}(n)) = 1` over `GF(2)` and `(I + M_{r,c}(n)^3)^n = 0` over `GF(2)`.",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent",
+      "lean_statement_sha256": "152c102b57ddb03dbaac37b4ee825322d2295ecde2067dad0b446cdf89b94461",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_pascalWindow_zero_edge_det_and_nilpotent_nonvacuous"
+    },
+    {
+      "claim_id": "C6",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_hand_example_0_1_3` (Worked Hand Example `M_{0,1}(3)`):** The `3 x 3` window `M_{0,1}(3)` equals `[[1, 1, 1], [0, 1, 0], [1, 0, 0]]` over `GF(2)` and has characteristic polynomial `(X + 1)(X^2 + X + 1)`.",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_hand_example_0_1_3",
+      "lean_statement_sha256": "caa3ccc514f910a6d1097e2b0bacbba1c18f6ce279dc5935821ffd86143352cf",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": false,
+      "nonvacuous_witness": ""
+    },
+    {
+      "claim_id": "C7",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_classification_iff` (Complete Offset Classification):** For all `r, c >= 0`, `M_{r,c}(n)` has spectrum in `GF(4)` for every `n >= 1` if and only if `IsGoodOffsetPair r c` holds (up to swapping `r` and `c`: `r <= 1`, or `r = 2` with `c` odd, or `r = 3` with `c == 2 (mod 4)`).",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_classification_iff",
+      "lean_statement_sha256": "1ea8ac037ebd3b153577cdbd4ec46d5009f558aa4c9e40f3045a076f9e7d2fff",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_pascalWindow_classification_iff_nonvacuous"
+    },
+    {
+      "claim_id": "C8",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_worst_case_delay_upper` (Worst-Case Witness Bound — Upper Bound):** For every power of two `q = 2^j` with `j >= 1` and every offset pair `(r, c)` with `r <= q`, `c <= q`, and `not IsGoodOffsetPair r c`, there exists a size `n` with `1 <= n <= 5 * 2^j - 1` such that `M_{r,c}(n)` does not have spectrum in `GF(4)`.",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_worst_case_delay_upper",
+      "lean_statement_sha256": "ffc2df45aa38c17027f77ba7e0144125491edac1b2381b813891218dec99b4e4",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_pascalWindow_worst_case_delay_upper_nonvacuous"
+    },
+    {
+      "claim_id": "C9",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_worst_case_delay_sharp` (Worst-Case Witness Bound — Sharpness at `(2, 2^j)` and `(2^j, 2)`):** For every `j >= 1` and `(r, c) in {(2, 2^j), (2^j, 2)}`, `M_{r,c}(n)` has spectrum in `GF(4)` for every `1 <= n < 5 * 2^j - 1`, and fails to have spectrum in `GF(4)` at `n = 5 * 2^j - 1`.",
+      "lean_theorem": "PascalMod2Windows.pascalWindow_worst_case_delay_sharp",
+      "lean_statement_sha256": "d64ea9611176b48dc9c21e74b1fdeff7eea053dbc3ccf4c94ce60252be5408fe",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "is_main": true,
+      "nonvacuous_witness": "sanity_pascalWindow_worst_case_delay_sharp_nonvacuous"
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "PascalMod2Windows.IsGoodOffsetPair",
+      "kind": "modulo_operator",
+      "justification": "max r c % 4 = 2 is the Nat remainder by the literal 4: nonnegative, no zero divisor, so it is exactly max(r, c) == 2 (mod 4) as in the ledger. Sanity: (3, 6) good, (3, 4) not good."
+    },
+    {
+      "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_upper",
+      "kind": "nat_truncating_sub",
+      "justification": "5 * 2 ^ j - 1 parses as (5 * 2^j) - 1; under hypothesis 1 <= j, 5 * 2^j >= 10, so the Nat value equals the integer 5 * 2^j - 1 >= 9 (it would not truncate even at j = 0)."
+    },
+    {
+      "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_sharp",
+      "kind": "nat_truncating_sub",
+      "justification": "Both occurrences of 5 * 2 ^ j - 1 (strict bound on n and the failing size) are (5 * 2^j) - 1 with 5 * 2^j >= 10 under 1 <= j, hence the true integer value; the failing size is >= 9 >= 1, so the failure clause is not the trivial n = 0 case."
+    }
+  ],
+  "shipped_source_files": 8
+}

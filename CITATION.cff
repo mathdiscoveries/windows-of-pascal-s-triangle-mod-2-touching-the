@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+type: software
+message: "If you use or cite this Lean 4 formalization, please cite it using the metadata below. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+title: "Windows of Pascal's Triangle Mod 2 and GF(4) Spectrum: Complete Classification and Worst-Case Delay Bound"
+authors:
+  - family-names: "Hughes"
+    given-names: "Tyler B."
+    orcid: "https://orcid.org/0000-0001-6221-9014"
+license: "Apache-2.0"
+url: "https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the"
+abstract: "Standalone Lean 4.35 + Mathlib formalization (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 9 sorry specification stubs, zero native_decide, zero external hypotheses, standard axioms only) proving all 9 compared theorems for shifted n x n windows M_{r,c}(n) of Pascal's triangle modulo 2: Lucas mod-2 equivalence, field-extension GF(4)-spectrum characterization, an independent proof of the unshifted (0, 0) splitting consequence of Bacher-Chapman (2004, Theorem 1.4; exact factor multiplicity formula in Bacher-Chapman Theorem 1.4 and OEIS A085015), the boundary theorem for min(r, c) <= 1, zero-edge invertibility det = 1 and nilpotence (I + M^3)^n = 0, the hand example M_{0,1}(3), the complete symmetric iff classification (min(r, c) <= 1, or (2, odd), or (3, 2 mod 4)), and the exact worst-case witness delay bound 5 * 2^j - 1 on [0, 2^j]^2 attained at (2, 2^j) and (2^j, 2). Generated and checked by AI systems. No human mathematician has yet refereed the proof."

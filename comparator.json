@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd",
+    "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4",
+    "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum",
+    "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum",
+    "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent",
+    "PascalMod2Windows.pascalWindow_hand_example_0_1_3",
+    "PascalMod2Windows.pascalWindow_classification_iff",
+    "PascalMod2Windows.pascalWindow_worst_case_delay_upper",
+    "PascalMod2Windows.pascalWindow_worst_case_delay_sharp"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

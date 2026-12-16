@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Windows of Pascal's Triangle Mod 2 and GF(4) Spectrum: Complete Classification and Worst-Case Delay Bound"
+  description: "For natural numbers r, c, n, let M_{r,c}(n) be the n x n matrix over GF(2) whose (i, j) entry (0 <= i, j < n) is 1 if and only if (i + r) and (j + c) share no set bit (equivalently C(i + j + r + c, i + r) is odd). This standalone Lean 4.35 + Mathlib library proves 6 core theorems (5 shifted-window results plus an independent proof of the unshifted (0, 0) splitting consequence of Bacher-Chapman (2004, Theorem 1.4; exact factor multiplicity formula in Bacher-Chapman Theorem 1.4 and OEIS A085015)), 4 supporting lemmas, and 3 supporting propositions (9 compared targets), with zero additional hypotheses, zero sorry in the proved library, zero native_decide, and standard axioms only: complete symmetric classification (min(r, c) <= 1, (2, odd), or (3, 2 mod 4)), boundary min(r, c) <= 1, zero-edge det = 1 and (I + M^3)^n = 0, and sharp delay bound 5 * 2^j - 1 at (2, 2^j) and (2^j, 2). Archive: https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["15B33", "11B65", "11T06"]
+
+sources:
+  - title: "Windows of Pascal's triangle mod 2 touching the first two rows have spectrum in GF(4)"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the"
+    type: paper
+    location: "https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Archive record and companion claim ledger (https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the) stating all 9 compared Lean 4 theorems (177 library theorems and lemmas explicitly listed in PascalMod2Windows/Verify.lean) in pure-kernel Lean 4.35 + Mathlib (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 9 sorry specification stubs, zero native_decide, zero external hypotheses, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Symmetric Pascal matrices modulo p"
+    authors:
+      - "Roland Bacher"
+      - "Robin Chapman"
+    id: "arXiv:math/0212144"
+    type: paper
+    location: "European J. Combin. 25(4) (2004), 459-473; https://arxiv.org/abs/math/0212144"
+    relationship: independently-proves
+    note: "European J. Combin. 25(4) (2004), 459-473 (arXiv:math/0212144). Theorem 1.4 (exact factor multiplicity formula, also OEIS A085015) and the proof of Theorem 1.3 establish the principal r = c = 0 case, det = 1 at r = c = 0, and the nilpotency of I - P(n)^3, whereas Remark 1.9(ii) poses a different diagonal-offset mod-p characteristic-polynomial conjecture not resolved here. The shifted zero-edge determinant half of Theorem 9 is already known over Z by Hofer (2025, arXiv:2502.01343v1, Theorem A(8)) and Mereb (2022, arXiv:2210.12913v1, Corollary 1 and the symmetry observation on p. 5, via the triangular Theorem 1 on p. 2 and P = LDU); this library gives an independent proof of the unshifted (0, 0) splitting consequence of Bacher-Chapman (2004, Theorem 1.4; exact factor multiplicity formula in Bacher-Chapman Theorem 1.4 and OEIS A085015) and proves the new shifted GF(4)-spectral classification, cube-nilpotence (I + M^3)^n = 0 over GF(2), and sharp 5 * 2^j - 1 witness envelope in Lean 4."
+  - title: "A note on matrices over Z with entries stemming from binomial coefficients and from Catalan numbers once pure and once taken modulo 2"
+    authors:
+      - "Roswitha Hofer"
+    id: "arXiv:2502.01343"
+    type: paper
+    location: "https://arxiv.org/abs/2502.01343"
+    relationship: background
+    note: "arXiv:2502.01343v1 (2025), Theorem A(8), p. 2: proves integral determinant 1 for every shifted upper submatrix of the symmetric Pascal matrix P_2, whose mod-2 reduction and transposition yield the shifted zero-edge determinant half of Theorem 9, distinct from our shifted GF(4)-spectral classification, cube-nilpotence over GF(2), and sharp 5 * 2^j - 1 witness envelope."
+  - title: "Determinants of matrices related to the Pascal triangle"
+    authors:
+      - "Martín Mereb"
+    id: "arXiv:2210.12913"
+    type: paper
+    location: "https://arxiv.org/abs/2210.12913"
+    relationship: background
+    note: "arXiv:2210.12913v1 (2022), Corollary 1 and the symmetry observation on p. 5, via the triangular Theorem 1 on p. 2 and P = LDU: proves |det| = 1 in Z even for the unreduced binary-lift border submatrices of the Pascal triangle, accounting for the shifted zero-edge determinant half of Theorem 9 after mod-2 reduction."
+  - title: "OEIS A085015"
+    authors:
+      - "OEIS Foundation"
+    id: "https://oeis.org/A085015"
+    type: other
+    location: "https://oeis.org/A085015"
+    relationship: background
+    note: "Records the multiplicity of 1 for the unshifted r = c = 0 symmetric Pascal matrix mod 2 together with a pointer to Bacher and Chapman (arXiv:math/0212144, Theorem 1.4); the determinant and nilpotence facts belong to Bacher and Chapman (2004)."
+  - title: "Über die Ergänzungssätze zu den allgemeinen Reciprocitätsgesetzen"
+    authors:
+      - "Ernst Eduard Kummer"
+    id: "Zbl:044.1198cj"
+    type: paper
+    location: "https://zbmath.org/?q=an:044.1198cj"
+    relationship: background
+    note: "Kummer (1852) carry theorem characterizing odd binomial coefficients by binary disjointness."
+  - title: "The linear algebra of the Pascal matrix"
+    authors:
+      - "R. Brawer"
+      - "M. Pirovino"
+    id: "Zbl:0755.15012"
+    type: paper
+    location: "https://zbmath.org/?q=an:0755.15012"
+    relationship: background
+    note: "Brawer and Pirovino (1992): classical L L^T factorization and linear-algebraic properties of symmetric Pascal matrices."
+  - title: "Pascal's matrices"
+    authors:
+      - "G. S. Call"
+      - "D. J. Velleman"
+    id: "doi:10.1080/00029890.1993.11990415"
+    type: paper
+    location: "https://doi.org/10.1080/00029890.1993.11990415"
+    relationship: background
+    note: "Call and Velleman (1993): classical Pascal matrix identities and background."
+  - title: "Pascal matrices"
+    authors:
+      - "Alan Edelman"
+      - "Gilbert Strang"
+    id: "doi:10.1080/00029890.2004.11920065"
+    type: paper
+    location: "https://doi.org/10.1080/00029890.2004.11920065"
+    relationship: background
+    note: "Edelman and Strang (2004): survey of Pascal matrix factorizations and spectral properties."
+  - title: "Spectra of Boolean Graphs Over Finite Fields of Characteristic Two"
+    authors:
+      - "D. Scott Dillery"
+      - "John D. LaGrange"
+    id: "doi:10.4153/S0008439519000365"
+    type: paper
+    location: "https://doi.org/10.4153/S0008439519000365"
+    relationship: background
+    note: "D. Scott Dillery and John D. LaGrange (2020): characteristic-2 spectra of Boolean zero-divisor graphs corresponding to diagonal windows M_{1,1}(2^d - 2)."
+  - title: "Pascal-type matrices and eigenvalues of zero-divisor graphs of reduced rings"
+    authors:
+      - "Gahininath Sonawane"
+    id: "doi:10.1080/03081087.2025.2539336"
+    type: paper
+    location: "https://doi.org/10.1080/03081087.2025.2539336"
+    relationship: background
+    note: "Sonawane (2025): Pascal-type matrices and finite-field eigenvalues of zero-divisor graphs."
+
+status:
+  scope: "Compared targets: 9 of 9 (6 core theorems — 5 shifted-window results plus an independent proof of the unshifted (0, 0) splitting consequence of Bacher-Chapman (2004, Theorem 1.4; exact factor multiplicity formula in Bacher-Chapman Theorem 1.4 and OEIS A085015) — and 3 supporting propositions, plus 4 formalized lemmas) in pure-kernel Lean 4.35 + Mathlib (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 9 sorry specification stubs, zero native_decide, no additional hypotheses, standard axioms only; 177 library theorems and lemmas explicitly listed in PascalMod2Windows/Verify.lean). All claims archived at https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the are formalized directly in Lean without external axioms or unverified certificates."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud build VM and local machine"
+      prompting_notes: "Statement-first pure-kernel Lean 4.35 + Mathlib formalization; raw prompt transcripts and session logs are not archived in this repository."
+    - method: agent
+      models: []
+      framework: "AI systems (statement-fidelity audit)"
+      tool_setup: "Human-directed automated research and Lean 4 formalization workflow using AI systems paired with local Lean 4 kernel checking (lake build on Solution.lean and the implementation library, plus Verify.lean axiom checks on the implementation library, while Challenge.lean holds Palomar Comparator sorry placeholders; independent Palomar Comparator verification runs in the Palomar submission pipeline after submission); individual AI model versions and session logs are unrecorded in this archive."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "local machine"
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled Lean 4 formalization and statement-fidelity checks, while the Lean 4 kernel performed mechanical proof checking. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "None on all 9 compared Lean targets (6 core theorems and 3 supporting propositions; 9 of 9 exact in the recorded statement-fidelity manifest, 0 weaker, 0 different, 0 unformalized), with the 3 specification definitions (pascalWindow, HasGF4Spectrum, IsGoodOffsetPair) calibrated by affirmative and negative tests in PascalMod2Windows/Sanity.lean plus explicit hypothesis-satisfiability witnesses and binder-inhabitation checks for every binder-bearing compared target and signoffs on all 3 flagged natural-modulo/subtraction footguns."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems"
+  notes: "Automated statement-fidelity assessment (archived at https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the) compares all 9 compared theorem statements, all 3 specification definitions, the affirmative/negative calibration tests and hypothesis-satisfiability witnesses in `PascalMod2Windows/Sanity.lean`, and all 3 flagged natural-arithmetic footguns against the companion claim ledger in the pinned records. Mechanically, the 177 library theorems and lemmas explicitly listed in `PascalMod2Windows/Verify.lean` are checked in the pinned Lean 4.35.0 kernel receipt (zero `sorry` in `Solution.lean` and the proved library, zero `native_decide`, standard axioms only). Mechanical Comparator verification and editorial review run in the Palomar submission pipeline after submission. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "PascalMod2Windows"
+  theorems:
+    - name: "pascalWindow_entry_eq_one_iff_choose_odd"
+      informal: "Lucas mod-2 equivalence: entry (i, j) of M_{r,c}(n) is 1 iff C(i + j + r + c, i + r) is odd."
+    - name: "hasGF4Spectrum_iff_roots_in_GF4"
+      informal: "Algebraic characterization: M.charpoly factors as X^a (X + 1)^b (X^2 + X + 1)^d iff every root in every GF(2)-extension field satisfies alpha^4 = alpha."
+    - name: "pascalWindow_zero_zero_hasGF4Spectrum"
+      informal: "Unshifted corner (independent proof of the unshifted (0, 0) splitting consequence of Bacher-Chapman (2004, Theorem 1.4; exact factor multiplicity formula in Bacher-Chapman Theorem 1.4 and OEIS A085015), with the principal case and nilpotency of I - P(n)^3 in Bacher and Chapman, arXiv:math/0212144, Theorem 1.4 and proof of Theorem 1.3): M_{0,0}(n) has spectrum in GF(4) for every n."
+    - name: "pascalWindow_boundary_hasGF4Spectrum"
+      informal: "Boundary theorem (new general shifted-window part, distinct from Bacher-Chapman arXiv:math/0212144 Remark 1.9(ii), which poses a different diagonal-offset mod-p conjecture not resolved here): if r <= 1 or c <= 1, then M_{r,c}(n) has spectrum in GF(4) for every n."
+    - name: "pascalWindow_zero_edge_det_and_nilpotent"
+      informal: "Zero-edge invertibility and nilpotence: if r = 0 or c = 0, then det(M_{r,c}(n)) = 1 and (I + M_{r,c}(n)^3)^n = 0 over GF(2) (the principal r = c = 0 case, det = 1 at r = c = 0, and nilpotency of I - P(n)^3 are in Bacher-Chapman arXiv:math/0212144 Thm 1.4 / proof of Thm 1.3, and the shifted zero-edge determinant half follows from Hofer arXiv:2502.01343v1 Thm A(8) and Mereb (2022, arXiv:2210.12913v1, Corollary 1 and the symmetry observation on p. 5, via the triangular Theorem 1 on p. 2 and P = LDU); cube-nilpotence (I + M^3)^n = 0 for shifted zero-edge windows is proved here)."
+    - name: "pascalWindow_hand_example_0_1_3"
+      informal: "Worked hand example: M_{0,1}(3) = [[1,1,1],[0,1,0],[1,0,0]] and charpoly(M_{0,1}(3)) = (X + 1)(X^2 + X + 1)."
+    - name: "pascalWindow_classification_iff"
+      informal: "Complete symmetric offset classification: M_{r,c}(n) has GF(4) spectrum for all n >= 1 iff min(r,c) <= 1, or (min(r,c) = 2 and max(r,c) is odd), or (min(r,c) = 3 and max(r,c) == 2 mod 4)."
+    - name: "pascalWindow_worst_case_delay_upper"
+      informal: "Dyadic worst-case delay upper bound: every bad pair (r, c) with r, c <= 2^j (j >= 1) fails at some size 1 <= n <= 5 * 2^j - 1."
+    - name: "pascalWindow_worst_case_delay_sharp"
+      informal: "Sharpness of 5 * 2^j - 1: for every j >= 1, both (2, 2^j) and (2^j, 2) have GF(4) spectrum for all 1 <= n < 5 * 2^j - 1 and fail at n = 5 * 2^j - 1."

@@ -1,0 +1,1286 @@
+{
+  "status": "PASS",
+  "verify_file": "PascalMod2Windows/Verify.lean",
+  "print_axioms_statements": 177,
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge",
+      "line": null,
+      "kind": "modulo_operator",
+      "declaration": "PascalMod2Windows.IsGoodOffsetPair",
+      "details": [
+        "HMod.hMod",
+        "HMod.hMod at Nat"
+      ],
+      "source": "kernel",
+      "sources": [
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 72,
+      "kind": "nat_truncating_sub",
+      "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_sharp",
+      "snippet": "(∀ n : ℕ, 1 ≤ n → n < 5 * 2 ^ j - 1 → HasGF4Spectrum (pascalWindow r c n)) ∧",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 67,
+      "kind": "nat_truncating_sub",
+      "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_upper",
+      "snippet": "∃ n : ℕ, 1 ≤ n ∧ n ≤ 5 * 2 ^ j - 1 ∧ ¬ HasGF4Spectrum (pascalWindow r c n)",
+      "details": [
+        "HSub.hSub at Nat"
+      ],
+      "sources": [
+        "static",
+        "kernel"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 9,
+    "exact_lean_claims": 9,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 9,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "errors": []
+  },
+  "target": "PascalMod2Windows",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "PascalMod2Windows/Sanity.lean",
+  "source_files": 8,
+  "sources_sha256": "f959ae4285b79509e4650c97e2def57a471177aefafc3ef76bbb1e70f4d96a33",
+  "per_file_sha256": {
+    "PascalMod2Windows.lean": "fe35c12efd190b38f931ac7009792406bab0fe4ff3e2b82abe834ae8dc725d45",
+    "PascalMod2Windows/BitDeletion.lean": "338466d08c605f16247b91ca3cb92a02cf6fc5fd9ccaac97ff03e5c32f4bfdd5",
+    "PascalMod2Windows/Bordering.lean": "e50eeb39a8d95e55d6127f8ffceb4773d383022fcc536d4b8f5c94b52240bc29",
+    "PascalMod2Windows/Classification.lean": "e1b2075186336a18264f356e9ade96d70c500d7795bc9d1762836ffd19b7f8cd",
+    "PascalMod2Windows/Defs.lean": "d8bb26fb889c4575b534e244e873e75ccb79aa4f0c1d3fc783464d641ae75e52",
+    "PascalMod2Windows/Sanity.lean": "8d1c8a8282d94ba1497adc515898070d93af23120dd81ea72d1c1990233023ad",
+    "PascalMod2Windows/Verify.lean": "4f549e1d6807319cc12cd0cd6d7bf91308b9d429dfca7040531db71f8b579286",
+    "PascalMod2Windows/Witnesses.lean": "b18455f9a9901675544b03a1df82dac34c41fba1587784717871c328af2ba0a9"
+  },
+  "inputs_sha256": {
+    "PascalMod2Windows/Verify.lean": "4f549e1d6807319cc12cd0cd6d7bf91308b9d429dfca7040531db71f8b579286",
+    "PascalMod2Windows.lean": "fe35c12efd190b38f931ac7009792406bab0fe4ff3e2b82abe834ae8dc725d45",
+    "PascalMod2Windows/BitDeletion.lean": "338466d08c605f16247b91ca3cb92a02cf6fc5fd9ccaac97ff03e5c32f4bfdd5",
+    "PascalMod2Windows/Bordering.lean": "e50eeb39a8d95e55d6127f8ffceb4773d383022fcc536d4b8f5c94b52240bc29",
+    "PascalMod2Windows/Classification.lean": "e1b2075186336a18264f356e9ade96d70c500d7795bc9d1762836ffd19b7f8cd",
+    "PascalMod2Windows/Defs.lean": "d8bb26fb889c4575b534e244e873e75ccb79aa4f0c1d3fc783464d641ae75e52",
+    "PascalMod2Windows/Witnesses.lean": "b18455f9a9901675544b03a1df82dac34c41fba1587784717871c328af2ba0a9",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "9bef788fd06c6b157b6995c7260d3170e3ba99bc173f8dda0f5acf1569f48915"
+  },
+  "per_file_code_signatures": {
+    "PascalMod2Windows.lean": {
+      "code_sha256": "056bf3552241fcbc2f763d85b4955e29180b92977b260bcd6ef8bef813cd976b",
+      "code_lines": 6,
+      "doc_slots": [],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalMod2Windows/BitDeletion.lean": {
+      "code_sha256": "91680c2c660c3d7f7eec331dfe9d9046630b90bcb0fc8352a63fbaa8df4264b0",
+      "code_lines": 922,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          8,
+          false,
+          "mod_doc"
+        ],
+        [
+          34,
+          false,
+          "mod_doc"
+        ],
+        [
+          109,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "mod_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          301,
+          false,
+          "decl_doc"
+        ],
+        [
+          318,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "mod_doc"
+        ],
+        [
+          331,
+          false,
+          "decl_doc"
+        ],
+        [
+          333,
+          false,
+          "decl_doc"
+        ],
+        [
+          335,
+          false,
+          "decl_doc"
+        ],
+        [
+          337,
+          false,
+          "decl_doc"
+        ],
+        [
+          339,
+          false,
+          "decl_doc"
+        ],
+        [
+          341,
+          false,
+          "decl_doc"
+        ],
+        [
+          711,
+          false,
+          "mod_doc"
+        ],
+        [
+          711,
+          false,
+          "decl_doc"
+        ],
+        [
+          884,
+          false,
+          "decl_doc"
+        ],
+        [
+          895,
+          false,
+          "decl_doc"
+        ],
+        [
+          901,
+          false,
+          "decl_doc"
+        ],
+        [
+          908,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalMod2Windows/Bordering.lean": {
+      "code_sha256": "078db22631ecec684232f45f6d17c4aaeb2c44736b1d31fdb529d7158152c51a",
+      "code_lines": 1330,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "mod_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          54,
+          false,
+          "decl_doc"
+        ],
+        [
+          390,
+          false,
+          "decl_doc"
+        ],
+        [
+          455,
+          false,
+          "decl_doc"
+        ],
+        [
+          463,
+          false,
+          "mod_doc"
+        ],
+        [
+          522,
+          false,
+          "decl_doc"
+        ],
+        [
+          566,
+          false,
+          "mod_doc"
+        ],
+        [
+          566,
+          false,
+          "decl_doc"
+        ],
+        [
+          598,
+          false,
+          "decl_doc"
+        ],
+        [
+          604,
+          false,
+          "decl_doc"
+        ],
+        [
+          621,
+          false,
+          "decl_doc"
+        ],
+        [
+          674,
+          false,
+          "decl_doc"
+        ],
+        [
+          712,
+          false,
+          "decl_doc"
+        ],
+        [
+          725,
+          false,
+          "decl_doc"
+        ],
+        [
+          767,
+          false,
+          "decl_doc"
+        ],
+        [
+          928,
+          false,
+          "decl_doc"
+        ],
+        [
+          941,
+          false,
+          "decl_doc"
+        ],
+        [
+          964,
+          false,
+          "decl_doc"
+        ],
+        [
+          967,
+          false,
+          "decl_doc"
+        ],
+        [
+          972,
+          false,
+          "decl_doc"
+        ],
+        [
+          991,
+          false,
+          "mod_doc"
+        ],
+        [
+          1019,
+          false,
+          "decl_doc"
+        ],
+        [
+          1049,
+          false,
+          "decl_doc"
+        ],
+        [
+          1052,
+          false,
+          "decl_doc"
+        ],
+        [
+          1079,
+          false,
+          "decl_doc"
+        ],
+        [
+          1093,
+          false,
+          "decl_doc"
+        ],
+        [
+          1103,
+          false,
+          "mod_doc"
+        ],
+        [
+          1103,
+          false,
+          "decl_doc"
+        ],
+        [
+          1279,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalMod2Windows/Classification.lean": {
+      "code_sha256": "4cf4af714bf4ed15b66a3e0c57d22e8e59e7a7efb0dd01cd89856d017a9f27fb",
+      "code_lines": 619,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          77,
+          false,
+          "mod_doc"
+        ],
+        [
+          130,
+          false,
+          "decl_doc"
+        ],
+        [
+          257,
+          false,
+          "decl_doc"
+        ],
+        [
+          373,
+          false,
+          "decl_doc"
+        ],
+        [
+          405,
+          false,
+          "mod_doc"
+        ],
+        [
+          405,
+          false,
+          "decl_doc"
+        ],
+        [
+          528,
+          false,
+          "decl_doc"
+        ],
+        [
+          541,
+          false,
+          "mod_doc"
+        ],
+        [
+          608,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalMod2Windows/Defs.lean": {
+      "code_sha256": "b94742fc822673f20fe66fb37346f80cab9907e5c0bd5a427de7328cc43594c2",
+      "code_lines": 14,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          11,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalMod2Windows/Sanity.lean": {
+      "code_sha256": "d9128efc1f26e8146dad2ea5f0ea5db219d2d8bb8f56d2c80134d405dccc90ca",
+      "code_lines": 54,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          6,
+          false,
+          "decl_doc"
+        ],
+        [
+          8,
+          false,
+          "decl_doc"
+        ],
+        [
+          10,
+          false,
+          "decl_doc"
+        ],
+        [
+          12,
+          false,
+          "decl_doc"
+        ],
+        [
+          20,
+          false,
+          "decl_doc"
+        ],
+        [
+          25,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalMod2Windows/Verify.lean": {
+      "code_sha256": "cb9cc9b333f2ed588080060fc36b9f3dede5ae8fa2454da8be27342656edad8c",
+      "code_lines": 180,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "PascalMod2Windows/Witnesses.lean": {
+      "code_sha256": "1bdb3ad0483314c9723b415f52f5861489ea40225c9c3f92ce1e6ee65ca9335b",
+      "code_lines": 633,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          6,
+          false,
+          "mod_doc"
+        ],
+        [
+          115,
+          false,
+          "decl_doc"
+        ],
+        [
+          139,
+          false,
+          "mod_doc"
+        ],
+        [
+          139,
+          false,
+          "decl_doc"
+        ],
+        [
+          162,
+          false,
+          "mod_doc"
+        ],
+        [
+          162,
+          false,
+          "decl_doc"
+        ],
+        [
+          227,
+          false,
+          "decl_doc"
+        ],
+        [
+          229,
+          false,
+          "decl_doc"
+        ],
+        [
+          233,
+          false,
+          "decl_doc"
+        ],
+        [
+          235,
+          false,
+          "decl_doc"
+        ],
+        [
+          237,
+          false,
+          "decl_doc"
+        ],
+        [
+          239,
+          false,
+          "decl_doc"
+        ],
+        [
+          333,
+          false,
+          "mod_doc"
+        ],
+        [
+          333,
+          false,
+          "decl_doc"
+        ],
+        [
+          336,
+          false,
+          "decl_doc"
+        ],
+        [
+          401,
+          false,
+          "decl_doc"
+        ],
+        [
+          407,
+          false,
+          "decl_doc"
+        ],
+        [
+          410,
+          false,
+          "decl_doc"
+        ],
+        [
+          412,
+          false,
+          "decl_doc"
+        ],
+        [
+          476,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "9bef788fd06c6b157b6995c7260d3170e3ba99bc173f8dda0f5acf1569f48915",
+    "lakefile.toml": "6283da6b4e7d352e2615be3b169bb2dbc02d2c9468f8968390a526a9205ab3b2"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "sanity_pascalWindow_zero_edge_det_and_nilpotent_nonvacuous",
+      "sanity_pascalWindow_entry_eq_one_iff_choose_odd_nonvacuous",
+      "sanity_pascalWindow_classification_iff_nonvacuous",
+      "sanity_hasGF4Spectrum_neg",
+      "sanity_isGoodOffsetPair_neg",
+      "sanity_pascalWindow_worst_case_delay_sharp_nonvacuous",
+      "sanity_hasGF4Spectrum_pos",
+      "sanity_pascalWindow_worst_case_delay_upper_nonvacuous",
+      "sanity_pascalWindow_boundary_hasGF4Spectrum_nonvacuous",
+      "sanity_isGoodOffsetPair_pos",
+      "sanity_pascalWindow_pos",
+      "sanity_pascalWindow_zero_zero_hasGF4Spectrum_nonvacuous",
+      "sanity_hasGF4Spectrum_iff_roots_in_GF4_nonvacuous",
+      "sanity_pascalWindow_neg",
+      "sanity_isGoodOffsetPair_neg_3_4"
+    ],
+    "nonvacuous_witnesses": 5,
+    "positive_tests": 3,
+    "negative_tests": 4,
+    "errors": []
+  },
+  "declarations_verified": 177,
+  "axioms_stdout_sha256": "d73feafa3c6c319d6802e5d93c267b2bf0bdec22a94e91caf481564e9e345153",
+  "axioms_out": "PascalMod2Windows/axioms.out",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "PascalMod2Windows.zmod2_add_self": "∀ (x : ZMod 2), Eq (instHAdd.hAdd x x) 0",
+      "PascalMod2Windows.zmod2_neg_eq": "∀ (x : ZMod 2), Eq (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x) x",
+      "PascalMod2Windows.zmod2_sub_eq_add": "∀ (x y : ZMod 2), Eq (instHSub.hSub x y) (instHAdd.hAdd x y)",
+      "PascalMod2Windows.zmod2_poly_add_self": "∀ (p : Polynomial (ZMod 2)), Eq (instHAdd.hAdd p p) 0",
+      "PascalMod2Windows.zmod2_poly_neg_eq": "∀ (p : Polynomial (ZMod 2)), Eq (Polynomial.instNeg.neg p) p",
+      "PascalMod2Windows.zmod2_poly_sub_eq_add": "∀ (p q : Polynomial (ZMod 2)), Eq (instHSub.hSub p q) (instHAdd.hAdd p q)",
+      "PascalMod2Windows.zmod2_matrix_neg_eq": "∀ {m : Type u_1} {n : Type u_2} (M : Matrix m n (ZMod 2)), Eq (Matrix.neg.neg M) M",
+      "PascalMod2Windows.zmod2_poly_matrix_neg_eq": "∀ {m : Type u_1} {n : Type u_2} (M : Matrix m n (Polynomial (ZMod 2))), Eq (Matrix.neg.neg M) M",
+      "PascalMod2Windows.zmod2_poly_matrix_add_self": "∀ {m : Type u_1} {n : Type u_2} (M : Matrix m n (Polynomial (ZMod 2))), Eq (instHAdd.hAdd M M) 0",
+      "PascalMod2Windows.zmod2_poly_matrix_sub_eq_add": "∀ {m : Type u_1} {n : Type u_2} (M N : Matrix m n (Polynomial (ZMod 2))), Eq (instHSub.hSub M N) (instHAdd.hAdd M N)",
+      "PascalMod2Windows.zmod2_charmatrix_eq": "∀ {n : Type u_1} [inst : DecidableEq n] [inst_1 : Fintype n] (M : Matrix n n (ZMod 2)),   Eq M.charmatrix     (instHAdd.hAdd (RingHom.instFunLike.coe (Matrix.scalar n) Polynomial.X)       (M.map (RingHom.instFunLike.coe Polynomial.C)))",
+      "PascalMod2Windows.nat_and_eq_zero_iff_odd_choose": "∀ (u v : Nat), Iff (Eq (instHAndOfAndOp.hAnd u v) 0) (Odd ((instHAdd.hAdd u v).choose u))",
+      "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd": "∀ (r c n : Nat) (i j : Fin n),   Iff (Eq (PascalMod2Windows.pascalWindow r c n i j) 1)     (Odd ((instHAdd.hAdd (instHAdd.hAdd (instHAdd.hAdd i.val j.val) r) c).choose (instHAdd.hAdd i.val r)))",
+      "PascalMod2Windows.isGF4Poly_one": "PascalMod2Windows.IsGF4Poly 1",
+      "PascalMod2Windows.isGF4Poly_X": "PascalMod2Windows.IsGF4Poly Polynomial.X",
+      "PascalMod2Windows.isGF4Poly_X_add_one": "PascalMod2Windows.IsGF4Poly (instHAdd.hAdd Polynomial.X 1)",
+      "PascalMod2Windows.isGF4Poly_quad": "PascalMod2Windows.IsGF4Poly (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) Polynomial.X) 1)",
+      "PascalMod2Windows.isGF4Poly_mul": "∀ {p q : Polynomial (ZMod 2)},   PascalMod2Windows.IsGF4Poly p → PascalMod2Windows.IsGF4Poly q → PascalMod2Windows.IsGF4Poly (instHMul.hMul p q)",
+      "PascalMod2Windows.isGF4Poly_pow": "∀ {p : Polynomial (ZMod 2)},   PascalMod2Windows.IsGF4Poly p → ∀ (k : Nat), PascalMod2Windows.IsGF4Poly (instHPow.hPow p k)",
+      "PascalMod2Windows.isGF4Poly_monic": "∀ {p : Polynomial (ZMod 2)}, PascalMod2Windows.IsGF4Poly p → p.Monic",
+      "PascalMod2Windows.zmod2_monic_of_ne_zero": "∀ {p : Polynomial (ZMod 2)}, Ne p 0 → p.Monic",
+      "PascalMod2Windows.zmod2_quad_irreducible": "Irreducible (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) Polynomial.X) 1)",
+      "PascalMod2Windows.zmod2_X4_add_X_factor": "Eq (instHAdd.hAdd (instHPow.hPow Polynomial.X 4) Polynomial.X)   (instHMul.hMul (instHMul.hMul Polynomial.X (instHAdd.hAdd Polynomial.X 1))     (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) Polynomial.X) 1))",
+      "PascalMod2Windows.zmod2_poly_monic_dvd_X4_add_X_isGF4Poly": "∀ {p : Polynomial (ZMod 2)},   p.Monic →     Irreducible p →       semigroupDvd.dvd p (instHAdd.hAdd (instHPow.hPow Polynomial.X 4) Polynomial.X) → PascalMod2Windows.IsGF4Poly p",
+      "PascalMod2Windows.char2_add_self_of_algebra": "∀ {K : Type u_1} [inst : Ring K] [Algebra (ZMod 2) K] (x : K), Eq (instHAdd.hAdd x x) 0",
+      "PascalMod2Windows.isGF4Poly_iff_roots_in_GF4": "∀ {p : Polynomial (ZMod 2)},   p.Monic →     Iff (PascalMod2Windows.IsGF4Poly p)       (∀ (K : Type) [inst : Field K] [inst_1 : Algebra (ZMod 2) K] (α : K),         Eq (AlgHom.funLike.coe (Polynomial.aeval α) p) 0 → Eq (instHPow.hPow α 4) α)",
+      "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) (ZMod 2)),   Iff (PascalMod2Windows.HasGF4Spectrum M)     (∀ (K : Type) [inst : Field K] [inst_1 : Algebra (ZMod 2) K] (α : K),       Eq (AlgHom.funLike.coe (Polynomial.aeval α) M.charpoly) 0 → Eq (instHPow.hPow α 4) α)",
+      "PascalMod2Windows.isGF4Poly_mul_iff": "∀ {p q : Polynomial (ZMod 2)},   p.Monic →     q.Monic →       Iff (PascalMod2Windows.IsGF4Poly (instHMul.hMul p q))         (And (PascalMod2Windows.IsGF4Poly p) (PascalMod2Windows.IsGF4Poly q))",
+      "PascalMod2Windows.pascalWindow_transpose": "∀ (r c n : Nat), Eq (PascalMod2Windows.pascalWindow r c n).transpose (PascalMod2Windows.pascalWindow c r n)",
+      "PascalMod2Windows.pascalWindow_charpoly_comm": "∀ (r c n : Nat), Eq (PascalMod2Windows.pascalWindow r c n).charpoly (PascalMod2Windows.pascalWindow c r n).charpoly",
+      "PascalMod2Windows.pascalWindow_det_comm": "∀ (r c n : Nat), Eq (PascalMod2Windows.pascalWindow r c n).det (PascalMod2Windows.pascalWindow c r n).det",
+      "PascalMod2Windows.hasGF4Spectrum_comm": "∀ (r c n : Nat),   Iff (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n))     (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow c r n))",
+      "PascalMod2Windows.countBit0_le": "∀ (e m : Nat), instLENat.le (PascalMod2Windows.countBit0 e m) m",
+      "PascalMod2Windows.countBit0_add_countBit1": "∀ (e m : Nat), Eq (instHAdd.hAdd (PascalMod2Windows.countBit0 e m) (PascalMod2Windows.countBit1 e m)) m",
+      "PascalMod2Windows.countBit1_eq": "∀ (e m : Nat),   Eq (PascalMod2Windows.countBit1 e m)     (instHAdd.hAdd (instHMul.hMul (instHDiv.hDiv m (instHMul.hMul 2 (instHPow.hPow 2 e))) (instHPow.hPow 2 e))       (instHSub.hSub (instHMod.hMod m (instHMul.hMul 2 (instHPow.hPow 2 e))) (instHPow.hPow 2 e)))",
+      "PascalMod2Windows.countBit0_zero": "∀ (e : Nat), Eq (PascalMod2Windows.countBit0 e 0) 0",
+      "PascalMod2Windows.countBit1_zero": "∀ (e : Nat), Eq (PascalMod2Windows.countBit1 e 0) 0",
+      "PascalMod2Windows.testBit_eq_decide_mod": "∀ (e t : Nat),   Eq (t.testBit e)     (((instHPow.hPow 2 e).decLe (instHMod.hMod t (instHMul.hMul 2 (instHPow.hPow 2 e)))).decide       (instLENat.le (instHPow.hPow 2 e) (instHMod.hMod t (instHMul.hMul 2 (instHPow.hPow 2 e)))))",
+      "PascalMod2Windows.countBit0_succ": "∀ (e m : Nat),   Eq (PascalMod2Windows.countBit0 e (instHAdd.hAdd m 1))     (instHAdd.hAdd (PascalMod2Windows.countBit0 e m) (ite (Eq (m.testBit e) Bool.true) 0 1))",
+      "PascalMod2Windows.countBit1_succ": "∀ (e m : Nat),   Eq (PascalMod2Windows.countBit1 e (instHAdd.hAdd m 1))     (instHAdd.hAdd (PascalMod2Windows.countBit1 e m) (ite (Eq (m.testBit e) Bool.true) 1 0))",
+      "PascalMod2Windows.countBit0_mono": "∀ (e : Nat) {m₁ m₂ : Nat},   instLENat.le m₁ m₂ → instLENat.le (PascalMod2Windows.countBit0 e m₁) (PascalMod2Windows.countBit0 e m₂)",
+      "PascalMod2Windows.countBit1_mono": "∀ (e : Nat) {m₁ m₂ : Nat},   instLENat.le m₁ m₂ → instLENat.le (PascalMod2Windows.countBit1 e m₁) (PascalMod2Windows.countBit1 e m₂)",
+      "PascalMod2Windows.countBit0Interval_add_countBit1Interval": "∀ (e r n : Nat),   Eq (instHAdd.hAdd (PascalMod2Windows.countBit0Interval e r n) (PascalMod2Windows.countBit1Interval e r n)) n",
+      "PascalMod2Windows.insertBit_div_two_pow": "∀ (e : Nat) (b : Bool) (x : Nat),   Eq (instHDiv.hDiv (PascalMod2Windows.insertBit e b x) (instHMul.hMul 2 (instHPow.hPow 2 e)))     (instHDiv.hDiv x (instHPow.hPow 2 e))",
+      "PascalMod2Windows.insertBit_mod_two_mul_pow": "∀ (e : Nat) (b : Bool) (x : Nat),   Eq (instHMod.hMod (PascalMod2Windows.insertBit e b x) (instHMul.hMul 2 (instHPow.hPow 2 e)))     (instHAdd.hAdd (ite (Eq b Bool.true) (instHPow.hPow 2 e) 0) (instHMod.hMod x (instHPow.hPow 2 e)))",
+      "PascalMod2Windows.insertBit_mod_pow": "∀ (e : Nat) (b : Bool) (x : Nat),   Eq (instHMod.hMod (PascalMod2Windows.insertBit e b x) (instHPow.hPow 2 e)) (instHMod.hMod x (instHPow.hPow 2 e))",
+      "PascalMod2Windows.insertBit_testBit_self": "∀ (e : Nat) (b : Bool) (x : Nat), Eq ((PascalMod2Windows.insertBit e b x).testBit e) b",
+      "PascalMod2Windows.deleteBit_insertBit": "∀ (e : Nat) (b : Bool) (x : Nat), Eq (PascalMod2Windows.deleteBit e (PascalMod2Windows.insertBit e b x)) x",
+      "PascalMod2Windows.insertBit_deleteBit": "∀ (e t : Nat), Eq (PascalMod2Windows.insertBit e (t.testBit e) (PascalMod2Windows.deleteBit e t)) t",
+      "PascalMod2Windows.insertBit_lt_iff_countBit0": "∀ (e x m : Nat),   Iff (instLTNat.lt (PascalMod2Windows.insertBit e Bool.false x) m) (instLTNat.lt x (PascalMod2Windows.countBit0 e m))",
+      "PascalMod2Windows.insertBit_lt_iff_countBit1": "∀ (e x m : Nat),   Iff (instLTNat.lt (PascalMod2Windows.insertBit e Bool.true x) m) (instLTNat.lt x (PascalMod2Windows.countBit1 e m))",
+      "PascalMod2Windows.insertBit_false_add_odd_mul_pow": "∀ (e k x : Nat),   Eq     (instHAdd.hAdd (PascalMod2Windows.insertBit e Bool.false x)       (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e)))     (PascalMod2Windows.insertBit e Bool.true (instHAdd.hAdd x (instHMul.hMul k (instHPow.hPow 2 e))))",
+      "PascalMod2Windows.insertBit_true_add_odd_mul_pow": "∀ (e k x : Nat),   Eq     (instHAdd.hAdd (PascalMod2Windows.insertBit e Bool.true x)       (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e)))     (PascalMod2Windows.insertBit e Bool.false (instHAdd.hAdd x (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e))))",
+      "PascalMod2Windows.insertBit_testBit": "∀ (e : Nat) (b : Bool) (x j : Nat),   Eq ((PascalMod2Windows.insertBit e b x).testBit j)     (ite (instLTNat.lt j e) (x.testBit j) (ite (Eq j e) b (x.testBit (instHSub.hSub j 1))))",
+      "PascalMod2Windows.insertBit_and_eq_zero_iff": "∀ (e : Nat) (b₁ b₂ : Bool) (x y : Nat),   Iff (Eq (instHAndOfAndOp.hAnd (PascalMod2Windows.insertBit e b₁ x) (PascalMod2Windows.insertBit e b₂ y)) 0)     (And (Eq (b₁.and b₂) Bool.false) (Eq (instHAndOfAndOp.hAnd x y) 0))",
+      "PascalMod2Windows.bitSplitEquiv_add_inl": "∀ (e r n : Nat) (i : Fin (PascalMod2Windows.countBit0Interval e r n)),   Eq (instHAdd.hAdd (EquivLike.toFunLike.coe (PascalMod2Windows.bitSplitEquiv e r n) (Sum.inl i)).val r)     (PascalMod2Windows.insertBit e Bool.false (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) i.val))",
+      "PascalMod2Windows.bitSplitEquiv_add_inr": "∀ (e r n : Nat) (j : Fin (PascalMod2Windows.countBit1Interval e r n)),   Eq (instHAdd.hAdd (EquivLike.toFunLike.coe (PascalMod2Windows.bitSplitEquiv e r n) (Sum.inr j)).val r)     (PascalMod2Windows.insertBit e Bool.true (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) j.val))",
+      "PascalMod2Windows.pascalWindow_reindex_bitSplit": "∀ (e r k n : Nat),   Eq     (EquivLike.toFunLike.coe       (Matrix.reindex (PascalMod2Windows.bitSplitEquiv e r n).symm (PascalMod2Windows.bitSplitEquiv e r n).symm)       (PascalMod2Windows.pascalWindow r         (instHAdd.hAdd r (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e))) n))     (Matrix.fromBlocks       (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit0 e r)         (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) (instHMul.hMul k (instHPow.hPow 2 e)))         (PascalMod2Windows.countBit0Interval e r n))       (EquivLike.toFunLike.coe Matrix.of fun i j =>         ite           (Eq             (instHAndOfAndOp.hAnd               (PascalMod2Windows.insertBit e Bool.false (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) i.val))               (PascalMod2Windows.insertBit e Bool.false                 (instHAdd.hAdd                   (instHAdd.hAdd (PascalMod2Windows.countBit1 e r)                     (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e)))                   j.val)))             0)           1 0)       0       (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit1 e r)         (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e)))         (PascalMod2Windows.countBit1Interval e r n)))",
+      "PascalMod2Windows.pascalWindow_charpoly_bitDeletion": "∀ (e r k n : Nat),   Eq     (PascalMod2Windows.pascalWindow r         (instHAdd.hAdd r (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e))) n).charpoly     (instHMul.hMul       (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit0 e r)           (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) (instHMul.hMul k (instHPow.hPow 2 e)))           (PascalMod2Windows.countBit0Interval e r n)).charpoly       (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit1 e r)           (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e)))           (PascalMod2Windows.countBit1Interval e r n)).charpoly)",
+      "PascalMod2Windows.pascalWindow_det_bitDeletion": "∀ (e r k n : Nat),   Eq     (PascalMod2Windows.pascalWindow r         (instHAdd.hAdd r (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e))) n).det     (instHMul.hMul       (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit0 e r)           (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) (instHMul.hMul k (instHPow.hPow 2 e)))           (PascalMod2Windows.countBit0Interval e r n)).det       (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit1 e r)           (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e)))           (PascalMod2Windows.countBit1Interval e r n)).det)",
+      "PascalMod2Windows.pascalWindow_hasGF4Spectrum_bitDeletion": "∀ (e r k n : Nat),   Iff     (PascalMod2Windows.HasGF4Spectrum       (PascalMod2Windows.pascalWindow r         (instHAdd.hAdd r (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e))) n))     (And       (PascalMod2Windows.HasGF4Spectrum         (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit0 e r)           (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) (instHMul.hMul k (instHPow.hPow 2 e)))           (PascalMod2Windows.countBit0Interval e r n)))       (PascalMod2Windows.HasGF4Spectrum         (PascalMod2Windows.pascalWindow (PascalMod2Windows.countBit1 e r)           (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e)))           (PascalMod2Windows.countBit1Interval e r n))))",
+      "PascalMod2Windows.exists_odd_mul_two_pow": "∀ {d : Nat},   instLTNat.lt 0 d →     Exists fun e => Exists fun k => Eq d (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e))",
+      "PascalMod2Windows.matrix_mul_scalar": "∀ {R : Type u_1} [inst : CommRing R] {m : Nat} (A : Matrix (Fin m) (Fin m) R) (c : R),   Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A (RingHom.instFunLike.coe (Matrix.scalar (Fin m)) c))     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (RingHom.instFunLike.coe (Matrix.scalar (Fin m)) c) A)",
+      "PascalMod2Windows.matrix_det_scalar": "∀ {R : Type u_1} [inst : CommRing R] {m : Nat} (c : R),   Eq (RingHom.instFunLike.coe (Matrix.scalar (Fin m)) c).det (instHPow.hPow c m)",
+      "PascalMod2Windows.det_fromBlocks_commute_zmod2": "∀ {m : Nat} (A B C D : Matrix (Fin m) (Fin m) (Polynomial (ZMod 2))),   Eq (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul C D) (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul D C) →     Ne D.det 0 →       Eq (Matrix.fromBlocks A B C D).det         (instHAdd.hAdd (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul A D)             (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul B C)).det",
+      "PascalMod2Windows.charpoly_fromBlocks_double": "∀ {m : Nat} (M : Matrix (Fin m) (Fin m) (ZMod 2)),   Eq (Matrix.fromBlocks M M M 0).charpoly     (instHAdd.hAdd         (instHAdd.hAdd (RingHom.instFunLike.coe (Matrix.scalar (Fin m)) (instHPow.hPow Polynomial.X 2))           (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul             (RingHom.instFunLike.coe (Matrix.scalar (Fin m)) Polynomial.X)             (M.map (RingHom.instFunLike.coe Polynomial.C))))         (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (M.map (RingHom.instFunLike.coe Polynomial.C))           (M.map (RingHom.instFunLike.coe Polynomial.C)))).det",
+      "PascalMod2Windows.gf4_add_self": "∀ (x : PascalMod2Windows.GF4), Eq (instHAdd.hAdd x x) 0",
+      "PascalMod2Windows.gf4_neg_eq": "∀ (x : PascalMod2Windows.GF4), Eq (SubtractionMonoid.toSubNegZeroMonoid.toNegZeroClass.neg x) x",
+      "PascalMod2Windows.omega4_sq_add_omega4_add_one": "Eq (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow PascalMod2Windows.omega4 2) PascalMod2Windows.omega4) 1) 0",
+      "PascalMod2Windows.omega4_add_sq": "Eq (instHAdd.hAdd PascalMod2Windows.omega4 (instHPow.hPow PascalMod2Windows.omega4 2)) 1",
+      "PascalMod2Windows.omega4_sq_eq": "Eq (instHPow.hPow PascalMod2Windows.omega4 2) (instHAdd.hAdd PascalMod2Windows.omega4 1)",
+      "PascalMod2Windows.omega4_cube": "Eq (instHPow.hPow PascalMod2Windows.omega4 3) 1",
+      "PascalMod2Windows.gf4_poly_add_self": "∀ (p : Polynomial PascalMod2Windows.GF4), Eq (instHAdd.hAdd p p) 0",
+      "PascalMod2Windows.gf4_poly_neg_eq": "∀ (p : Polynomial PascalMod2Windows.GF4), Eq (Polynomial.instNeg.neg p) p",
+      "PascalMod2Windows.charpoly_fromBlocks_double_map_GF4": "∀ {m : Nat} (M : Matrix (Fin m) (Fin m) (ZMod 2)),   Eq (Polynomial.map (AdjoinRoot.of PascalMod2Windows.quadPoly) (Matrix.fromBlocks M M M 0).charpoly)     (instHMul.hMul       ((Polynomial.map (AdjoinRoot.of PascalMod2Windows.quadPoly) M.charpoly).comp         (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C (instHPow.hPow PascalMod2Windows.omega4 2)) Polynomial.X))       ((Polynomial.map (AdjoinRoot.of PascalMod2Windows.quadPoly) M.charpoly).comp         (instHMul.hMul (RingHom.instFunLike.coe Polynomial.C PascalMod2Windows.omega4) Polynomial.X)))",
+      "PascalMod2Windows.isGF4Poly_fromBlocks_double_of": "∀ {m : Nat} {M : Matrix (Fin m) (Fin m) (ZMod 2)},   PascalMod2Windows.IsGF4Poly M.charpoly → PascalMod2Windows.IsGF4Poly (Matrix.fromBlocks M M M 0).charpoly",
+      "PascalMod2Windows.isGF4Poly_of_fromBlocks_double_aux": "∀ {m : Nat} {M : Matrix (Fin m) (Fin m) (ZMod 2)},   PascalMod2Windows.IsGF4Poly (Matrix.fromBlocks M M M 0).charpoly →     ∀ (L : Type) [inst : Field L] [inst_1 : Algebra (ZMod 2) L] (ζ : L),       Eq (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow ζ 2) ζ) 1) 0 →         ∀ (αL : L), Eq (AlgHom.funLike.coe (Polynomial.aeval αL) M.charpoly) 0 → Eq (instHPow.hPow αL 4) αL",
+      "PascalMod2Windows.irreducible_quad_of_no_root": "∀ {K : Type u_1} [inst : Field K],   (∀ (ζ : K), Ne (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow ζ 2) ζ) 1) 0) →     Irreducible (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) Polynomial.X) 1)",
+      "PascalMod2Windows.isGF4Poly_of_fromBlocks_double": "∀ {m : Nat} {M : Matrix (Fin m) (Fin m) (ZMod 2)},   PascalMod2Windows.IsGF4Poly (Matrix.fromBlocks M M M 0).charpoly → PascalMod2Windows.IsGF4Poly M.charpoly",
+      "PascalMod2Windows.and_two_mul": "∀ (a b : Nat),   Iff (Eq (instHAndOfAndOp.hAnd (instHMul.hMul 2 a) (instHMul.hMul 2 b)) 0) (Eq (instHAndOfAndOp.hAnd a b) 0)",
+      "PascalMod2Windows.and_two_mul_succ_left": "∀ (a b : Nat),   Iff (Eq (instHAndOfAndOp.hAnd (instHAdd.hAdd (instHMul.hMul 2 a) 1) (instHMul.hMul 2 b)) 0)     (Eq (instHAndOfAndOp.hAnd a b) 0)",
+      "PascalMod2Windows.and_two_mul_succ_right": "∀ (a b : Nat),   Iff (Eq (instHAndOfAndOp.hAnd (instHMul.hMul 2 a) (instHAdd.hAdd (instHMul.hMul 2 b) 1)) 0)     (Eq (instHAndOfAndOp.hAnd a b) 0)",
+      "PascalMod2Windows.and_two_mul_succ_both_ne": "∀ (a b : Nat), Ne (instHAndOfAndOp.hAnd (instHAdd.hAdd (instHMul.hMul 2 a) 1) (instHAdd.hAdd (instHMul.hMul 2 b) 1)) 0",
+      "PascalMod2Windows.pascalWindow_even_diag_reindex": "∀ (s m : Nat),   Eq     (EquivLike.toFunLike.coe       (Matrix.reindex (PascalMod2Windows.evenOddEquiv m).symm (PascalMod2Windows.evenOddEquiv m).symm)       (PascalMod2Windows.pascalWindow (instHMul.hMul 2 s) (instHMul.hMul 2 s) (instHMul.hMul 2 m)))     (Matrix.fromBlocks (PascalMod2Windows.pascalWindow s s m) (PascalMod2Windows.pascalWindow s s m)       (PascalMod2Windows.pascalWindow s s m) 0)",
+      "PascalMod2Windows.pascalWindow_even_diag_hasGF4Spectrum_iff": "∀ (s m : Nat),   Iff     (PascalMod2Windows.HasGF4Spectrum       (PascalMod2Windows.pascalWindow (instHMul.hMul 2 s) (instHMul.hMul 2 s) (instHMul.hMul 2 m)))     (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow s s m))",
+      "PascalMod2Windows.pascalWindow_odd_diag_pascal_add": "∀ (s m : Nat),   Eq (PascalMod2Windows.pascalWindow (instHAdd.hAdd s 1) (instHAdd.hAdd s 1) m)     (instHAdd.hAdd (PascalMod2Windows.pascalWindow s (instHAdd.hAdd s 1) m)       (PascalMod2Windows.pascalWindow (instHAdd.hAdd s 1) s m))",
+      "PascalMod2Windows.pascalWindow_odd_diag_reindex": "∀ (s m : Nat),   Eq     (EquivLike.toFunLike.coe       (Matrix.reindex (PascalMod2Windows.evenOddEquiv m).symm (PascalMod2Windows.evenOddEquiv m).symm)       (PascalMod2Windows.pascalWindow (instHAdd.hAdd (instHMul.hMul 2 s) 1) (instHAdd.hAdd (instHMul.hMul 2 s) 1)         (instHMul.hMul 2 m)))     (Matrix.fromBlocks 0 (PascalMod2Windows.pascalWindow s (instHAdd.hAdd s 1) m)       (PascalMod2Windows.pascalWindow (instHAdd.hAdd s 1) s m)       (instHAdd.hAdd (PascalMod2Windows.pascalWindow s (instHAdd.hAdd s 1) m)         (PascalMod2Windows.pascalWindow (instHAdd.hAdd s 1) s m)))",
+      "PascalMod2Windows.pascalWindow_odd_diag_charpoly": "∀ (s m : Nat),   Eq     (PascalMod2Windows.pascalWindow (instHAdd.hAdd (instHMul.hMul 2 s) 1) (instHAdd.hAdd (instHMul.hMul 2 s) 1)         (instHMul.hMul 2 m)).charpoly     (instHPow.hPow (PascalMod2Windows.pascalWindow s (instHAdd.hAdd s 1) m).charpoly 2)",
+      "PascalMod2Windows.sum_symmetric_zmod2_poly": "∀ {n : Nat} (A : Matrix (Fin n) (Fin n) (Polynomial (ZMod 2))),   Eq A.transpose A → Eq (Finset.univ.sum fun i => Finset.univ.sum fun j => A i j) (Finset.univ.sum fun i => A i i)",
+      "PascalMod2Windows.zmod2_poly_sign_smul": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] (σ : Equiv.Perm α) (p : Polynomial (ZMod 2)),   Eq (instHSMul.hSMul (MonoidHom.instFunLike.coe Equiv.Perm.sign σ) p) p",
+      "PascalMod2Windows.det_zmod2_poly_eq_sum": "∀ {n : Nat} (M : Matrix (Fin n) (Fin n) (Polynomial (ZMod 2))),   Eq M.det (Finset.univ.sum fun σ => Finset.univ.prod fun i => M (EquivLike.toFunLike.coe σ i) i)",
+      "PascalMod2Windows.derivative_finset_prod": "∀ {ι : Type u_1} [inst : DecidableEq ι] {R : Type u_2} [inst_1 : CommRing R] (s : Finset ι) (f : ι → Polynomial R),   Eq (LinearMap.instFunLike.coe Polynomial.derivative (s.prod fun i => f i))     (s.sum fun i =>       instHMul.hMul (LinearMap.instFunLike.coe Polynomial.derivative (f i)) ((s.erase i).prod fun j => f j))",
+      "PascalMod2Windows.trace_adjugate_charmatrix_eq_derivative": "∀ {n : Nat} (H : Matrix (Fin n) (Fin n) (ZMod 2)),   Eq (Finset.univ.sum fun i => H.charmatrix.adjugate i i) (LinearMap.instFunLike.coe Polynomial.derivative H.charpoly)",
+      "PascalMod2Windows.det_bordered_zmod2_poly": "∀ {n : Nat} (a : Polynomial (ZMod 2)) (u v : Fin n → Polynomial (ZMod 2))   (B : Matrix (Fin n) (Fin n) (Polynomial (ZMod 2))),   Ne B.det 0 →     Eq       (Matrix.fromBlocks (EquivLike.toFunLike.coe Matrix.of fun x x_1 => a)           (EquivLike.toFunLike.coe Matrix.of fun x j => u j) (EquivLike.toFunLike.coe Matrix.of fun i x => v i) B).det       (instHAdd.hAdd (instHMul.hMul a B.det)         (Finset.univ.sum fun i => Finset.univ.sum fun j => instHMul.hMul (instHMul.hMul (u i) (B.adjugate i j)) (v j)))",
+      "PascalMod2Windows.pascalWindow_zero_zero_succ_charpoly": "∀ (n : Nat),   Eq (PascalMod2Windows.pascalWindow 0 0 (instHAdd.hAdd n 1)).charpoly     (instHAdd.hAdd (instHMul.hMul (instHAdd.hAdd Polynomial.X 1) (PascalMod2Windows.pascalWindow 1 1 n).charpoly)       (LinearMap.instFunLike.coe Polynomial.derivative (PascalMod2Windows.pascalWindow 1 1 n).charpoly))",
+      "PascalMod2Windows.charpoly_one_one_coeff_parity": "∀ (n k : Nat),   Ne (instHMod.hMod k 2) (instHMod.hMod n 2) →     Eq (Finsupp.instFunLike.coe (PascalMod2Windows.pascalWindow 1 1 n).charpoly.coeff k) 0",
+      "PascalMod2Windows.charpoly_one_one_derivative_even": "∀ {n : Nat},   Even n → Eq (LinearMap.instFunLike.coe Polynomial.derivative (PascalMod2Windows.pascalWindow 1 1 n).charpoly) 0",
+      "PascalMod2Windows.X_mul_charpoly_one_one_derivative_odd": "∀ {n : Nat},   Odd n →     Eq       (instHMul.hMul Polynomial.X         (LinearMap.instFunLike.coe Polynomial.derivative (PascalMod2Windows.pascalWindow 1 1 n).charpoly))       (PascalMod2Windows.pascalWindow 1 1 n).charpoly",
+      "PascalMod2Windows.pascalWindow_zero_zero_succ_charpoly_even": "∀ {n : Nat},   Even n →     Eq (PascalMod2Windows.pascalWindow 0 0 (instHAdd.hAdd n 1)).charpoly       (instHMul.hMul (instHAdd.hAdd Polynomial.X 1) (PascalMod2Windows.pascalWindow 1 1 n).charpoly)",
+      "PascalMod2Windows.X_mul_pascalWindow_zero_zero_succ_charpoly_odd": "∀ {n : Nat},   Odd n →     Eq (instHMul.hMul Polynomial.X (PascalMod2Windows.pascalWindow 0 0 (instHAdd.hAdd n 1)).charpoly)       (instHMul.hMul (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) Polynomial.X) 1)         (PascalMod2Windows.pascalWindow 1 1 n).charpoly)",
+      "PascalMod2Windows.pascalWindow_one_one_hasGF4Spectrum_iff": "∀ (n : Nat),   Iff (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 1 1 n))     (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 0 0 (instHAdd.hAdd n 1)))",
+      "PascalMod2Windows.pascalWindow_charpoly_zero": "∀ (r c : Nat), Eq (PascalMod2Windows.pascalWindow r c 0).charpoly 1",
+      "PascalMod2Windows.pascalWindow_hasGF4Spectrum_zero": "∀ (r c : Nat), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c 0)",
+      "PascalMod2Windows.pascalWindow_zero_one_one_charpoly": "Eq (PascalMod2Windows.pascalWindow 0 1 1).charpoly (instHAdd.hAdd Polynomial.X 1)",
+      "PascalMod2Windows.pascalWindow_zero_zero_one_charpoly": "Eq (PascalMod2Windows.pascalWindow 0 0 1).charpoly (instHAdd.hAdd Polynomial.X 1)",
+      "PascalMod2Windows.countBit0_one": "∀ (e : Nat), Eq (PascalMod2Windows.countBit0 e 1) 1",
+      "PascalMod2Windows.countBit1_one": "∀ (e : Nat), Eq (PascalMod2Windows.countBit1 e 1) 0",
+      "PascalMod2Windows.countBit1Interval_zero_lt": "∀ (e n : Nat), instLTNat.lt 0 n → instLTNat.lt (PascalMod2Windows.countBit1Interval e 0 n) n",
+      "PascalMod2Windows.pascalWindow_zero_zero_and_zero_one_hasGF4Spectrum": "∀ (n : Nat),   And (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 0 0 n))     (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 0 1 n))",
+      "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum": "∀ (n : Nat), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 0 0 n)",
+      "PascalMod2Windows.pascalWindow_zero_left_hasGF4Spectrum": "∀ (c n : Nat), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 0 c n)",
+      "PascalMod2Windows.pascalWindow_one_left_hasGF4Spectrum": "∀ (c n : Nat), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 1 c n)",
+      "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum": "∀ (r c n : Nat),   Or (instLENat.le r 1) (instLENat.le c 1) → PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)",
+      "PascalMod2Windows.and_eq_self_le": "∀ {k i : Nat}, Eq (instHAndOfAndOp.hAnd k i) k → instLENat.le k i",
+      "PascalMod2Windows.pascalLower_det": "∀ (n : Nat), Eq (PascalMod2Windows.pascalLower n).det 1",
+      "PascalMod2Windows.submask_sum_zmod2": "∀ (n m : Nat),   instLTNat.lt m n → Eq (Finset.univ.sum fun k => ite (Eq (instHAndOfAndOp.hAnd k.val m) k.val) 1 0) (ite (Eq m 0) 1 0)",
+      "PascalMod2Windows.pascalLower_mul_transpose": "∀ (n : Nat),   Eq     (Matrix.instHMulOfFintypeOfMulOfAddCommMonoid.hMul (PascalMod2Windows.pascalLower n)       (PascalMod2Windows.pascalLower n).transpose)     (PascalMod2Windows.pascalWindow 0 0 n)",
+      "PascalMod2Windows.pascalWindow_zero_zero_det": "∀ (n : Nat), Eq (PascalMod2Windows.pascalWindow 0 0 n).det 1",
+      "PascalMod2Windows.pascalWindow_zero_left_det": "∀ (c n : Nat), Eq (PascalMod2Windows.pascalWindow 0 c n).det 1",
+      "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent": "∀ (r c n : Nat),   Or (Eq r 0) (Eq c 0) →     And (Eq (PascalMod2Windows.pascalWindow r c n).det 1)       (Eq (instHPow.hPow (instHAdd.hAdd 1 (instHPow.hPow (PascalMod2Windows.pascalWindow r c n) 3)) n) 0)",
+      "PascalMod2Windows.mulVec_pow_eigen": "∀ {n : Nat} {K : Type u_1} [inst : CommRing K] (A : Matrix (Fin n) (Fin n) K) (α : K) (v : Fin n → K),   Eq (A.mulVec v) (instHSMul.hSMul α v) →     ∀ (r : Nat), Eq ((instHPow.hPow A r).mulVec v) (instHSMul.hSMul (instHPow.hPow α r) v)",
+      "PascalMod2Windows.hasGF4Spectrum_of_pow_four_add_nilpotent": "∀ {n k : Nat} {M : Matrix (Fin n) (Fin n) (ZMod 2)},   Eq (instHPow.hPow (instHAdd.hAdd (instHPow.hPow M 4) M) k) 0 → PascalMod2Windows.HasGF4Spectrum M",
+      "PascalMod2Windows.pow_four_add_pow_eq_zero_of_hasGF4Spectrum": "∀ {n : Nat} {M : Matrix (Fin n) (Fin n) (ZMod 2)},   PascalMod2Windows.HasGF4Spectrum M → Eq (instHPow.hPow (instHAdd.hAdd (instHPow.hPow M 4) M) n) 0",
+      "PascalMod2Windows.not_hasGF4Spectrum_of_coprime_annihilator": "∀ {n : Nat} {M : Matrix (Fin n) (Fin n) (ZMod 2)} (q u v : Polynomial (ZMod 2)),   Eq (instHAdd.hAdd (instHMul.hMul u q) (instHMul.hMul v (instHAdd.hAdd (instHPow.hPow Polynomial.X 4) Polynomial.X)))       1 →     ∀ (w : Fin n → ZMod 2),       Ne w 0 → Eq ((AlgHom.funLike.coe (Polynomial.aeval M) q).mulVec w) 0 → Not (PascalMod2Windows.HasGF4Spectrum M)",
+      "PascalMod2Windows.pascalWindow_hand_example_0_1_3": "And   (Eq (PascalMod2Windows.pascalWindow 0 1 3)     (EquivLike.toFunLike.coe Matrix.of       (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 1 (Matrix.vecCons 1 Matrix.vecEmpty)))         (Matrix.vecCons (Matrix.vecCons 0 (Matrix.vecCons 1 (Matrix.vecCons 0 Matrix.vecEmpty)))           (Matrix.vecCons (Matrix.vecCons 1 (Matrix.vecCons 0 (Matrix.vecCons 0 Matrix.vecEmpty))) Matrix.vecEmpty)))))   (Eq (PascalMod2Windows.pascalWindow 0 1 3).charpoly     (instHMul.hMul (instHAdd.hAdd Polynomial.X 1)       (instHAdd.hAdd (instHAdd.hAdd (instHPow.hPow Polynomial.X 2) Polynomial.X) 1)))",
+      "PascalMod2Windows.nat_and_eq_zero_iff_mod_div": "∀ (a b : Nat),   Iff (Eq (instHAndOfAndOp.hAnd a b) 0)     (And (Eq (instHAndOfAndOp.hAnd (instHMod.hMod a 2) (instHMod.hMod b 2)) 0)       (Eq (instHAndOfAndOp.hAnd (instHDiv.hDiv a 2) (instHDiv.hDiv b 2)) 0))",
+      "PascalMod2Windows.disjointBits_eq_true_iff": "∀ (k a b : Nat),   instLTNat.lt a (instHPow.hPow 2 k) →     Iff (Eq (PascalMod2Windows.disjointBits k a b) Bool.true) (Eq (instHAndOfAndOp.hAnd a b) 0)",
+      "PascalMod2Windows.bool_to_zmod2_xor": "∀ (a b : Bool),   Eq (ite (Eq (a.xor b) Bool.true) 1 0) (instHAdd.hAdd (ite (Eq a Bool.true) 1 0) (ite (Eq b Bool.true) 1 0))",
+      "PascalMod2Windows.dotBool_eq_sum": "∀ (as bs : List Bool),   Eq as.length bs.length →     Eq (ite (Eq (PascalMod2Windows.dotBool as bs) Bool.true) 1 0)       (Finset.univ.sum fun j =>         instHMul.hMul (ite (Eq (as.getD j.val Bool.false) Bool.true) 1 0)           (ite (Eq (bs.getD j.val Bool.false) Bool.true) 1 0))",
+      "PascalMod2Windows.vecOfList_xorVecB": "∀ {n : Nat} (u v : List Bool),   Eq u.length n →     Eq v.length n →       Eq (PascalMod2Windows.vecOfList n (PascalMod2Windows.xorVecB u v))         (instHAdd.hAdd (PascalMod2Windows.vecOfList n u) (PascalMod2Windows.vecOfList n v))",
+      "PascalMod2Windows.length_xorVecB": "∀ (u v : List Bool), Eq u.length v.length → Eq (PascalMod2Windows.xorVecB u v).length u.length",
+      "PascalMod2Windows.length_mulVecB": "∀ (k r c n : Nat) (v : List Bool), Eq (PascalMod2Windows.mulVecB (PascalMod2Windows.pascalMatB k r c n) v).length n",
+      "PascalMod2Windows.vecOfList_mulVecB": "∀ {k r c n : Nat},   instLENat.le (instHAdd.hAdd n r) (instHPow.hPow 2 k) →     ∀ (v : List Bool),       Eq v.length n →         Eq (PascalMod2Windows.vecOfList n (PascalMod2Windows.mulVecB (PascalMod2Windows.pascalMatB k r c n) v))           ((PascalMod2Windows.pascalWindow r c n).mulVec (PascalMod2Windows.vecOfList n v))",
+      "PascalMod2Windows.length_evalPolyVecB": "∀ (k r c n : Nat) (cs cur : List Bool),   Eq cur.length n → Eq (PascalMod2Windows.evalPolyVecB (PascalMod2Windows.pascalMatB k r c n) n cs cur).length n",
+      "PascalMod2Windows.vecOfList_evalPolyVecB": "∀ {k r c n : Nat},   instLENat.le (instHAdd.hAdd n r) (instHPow.hPow 2 k) →     ∀ (cs cur : List Bool),       Eq cur.length n →         Eq           (PascalMod2Windows.vecOfList n             (PascalMod2Windows.evalPolyVecB (PascalMod2Windows.pascalMatB k r c n) n cs cur))           ((AlgHom.funLike.coe (Polynomial.aeval (PascalMod2Windows.pascalWindow r c n))                 (PascalMod2Windows.polyOfBools cs)).mulVec             (PascalMod2Windows.vecOfList n cur))",
+      "PascalMod2Windows.vecOfList_replicate_false": "∀ (n : Nat), Eq (PascalMod2Windows.vecOfList n (List.replicate n Bool.false)) 0",
+      "PascalMod2Windows.not_hasGF4Spectrum_of_poly_witness": "∀ {k r c n : Nat},   instLENat.le (instHAdd.hAdd n r) (instHPow.hPow 2 k) →     ∀ (cs : List Bool) (u v : Polynomial (ZMod 2)),       Eq           (instHAdd.hAdd (instHMul.hMul u (PascalMod2Windows.polyOfBools cs))             (instHMul.hMul v (instHAdd.hAdd (instHPow.hPow Polynomial.X 4) Polynomial.X)))           1 →         ∀ (w : List Bool),           Eq w.length n →             ∀ (i : Fin n),               Eq (w.getD i.val Bool.false) Bool.true →                 Eq (PascalMod2Windows.evalPolyVecB (PascalMod2Windows.pascalMatB k r c n) n cs w)                     (List.replicate n Bool.false) →                   Not (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n))",
+      "PascalMod2Windows.length_stepGF4B": "∀ (k r c n : Nat) (v : List Bool), Eq (PascalMod2Windows.stepGF4B (PascalMod2Windows.pascalMatB k r c n) v).length n",
+      "PascalMod2Windows.vecOfList_stepGF4B": "∀ {k r c n : Nat},   instLENat.le (instHAdd.hAdd n r) (instHPow.hPow 2 k) →     ∀ (v : List Bool),       Eq v.length n →         Eq (PascalMod2Windows.vecOfList n (PascalMod2Windows.stepGF4B (PascalMod2Windows.pascalMatB k r c n) v))           ((instHAdd.hAdd (instHPow.hPow (PascalMod2Windows.pascalWindow r c n) 4)                 (PascalMod2Windows.pascalWindow r c n)).mulVec             (PascalMod2Windows.vecOfList n v))",
+      "PascalMod2Windows.vecOfList_iterStepB": "∀ {k r c n : Nat},   instLENat.le (instHAdd.hAdd n r) (instHPow.hPow 2 k) →     ∀ (steps : Nat) (v : List Bool),       Eq v.length n →         Eq (PascalMod2Windows.vecOfList n (PascalMod2Windows.iterStepB (PascalMod2Windows.pascalMatB k r c n) steps v))           ((instHPow.hPow                 (instHAdd.hAdd (instHPow.hPow (PascalMod2Windows.pascalWindow r c n) 4)                   (PascalMod2Windows.pascalWindow r c n))                 steps).mulVec             (PascalMod2Windows.vecOfList n v))",
+      "PascalMod2Windows.iterStepB_add": "∀ (rows : List (List Bool)) (a b : Nat) (v : List Bool),   Eq (PascalMod2Windows.iterStepB rows (instHAdd.hAdd a b) v)     (PascalMod2Windows.iterStepB rows b (PascalMod2Windows.iterStepB rows a v))",
+      "PascalMod2Windows.hasGF4Spectrum_of_basisZero_fin": "∀ {k r c n steps : Nat},   instLENat.le (instHAdd.hAdd n r) (instHPow.hPow 2 k) →     (∀ (j : Fin n),         Eq           (PascalMod2Windows.iterStepB (PascalMod2Windows.pascalMatB k r c n) steps             (PascalMod2Windows.basisList n j.val))           (List.replicate n Bool.false)) →       PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)",
+      "PascalMod2Windows.hasGF4Spectrum_of_allBasisZeroB": "∀ {k r c n steps : Nat},   instLENat.le (instHAdd.hAdd n r) (instHPow.hPow 2 k) →     Eq (PascalMod2Windows.allBasisZeroB k r c n steps) Bool.true →       PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)",
+      "PascalMod2Windows.not_hasGF4Spectrum_2_2_9": "Not (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 2 2 9))",
+      "PascalMod2Windows.not_hasGF4Spectrum_5_5_13": "Not (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 5 5 13))",
+      "PascalMod2Windows.not_hasGF4Spectrum_3_3_19": "Not (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 3 3 19))",
+      "PascalMod2Windows.hasGF4Spectrum_2_2_of_lt_nine": "∀ {n : Nat}, instLTNat.lt n 9 → PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 2 2 n)",
+      "PascalMod2Windows.isGoodOffsetPair_comm": "∀ (r c : Nat), Iff (PascalMod2Windows.IsGoodOffsetPair r c) (PascalMod2Windows.IsGoodOffsetPair c r)",
+      "PascalMod2Windows.isGoodOffsetPair_of_le": "∀ {r c : Nat},   instLENat.le r c →     Iff (PascalMod2Windows.IsGoodOffsetPair r c)       (Or (instLENat.le r 1) (Or (And (Eq r 2) (Odd c)) (And (Eq r 3) (Eq (instHMod.hMod c 4) 2))))",
+      "PascalMod2Windows.countBit0_two": "∀ (e : Nat), Eq (PascalMod2Windows.countBit0 e 2) (ite (Eq e 0) 1 2)",
+      "PascalMod2Windows.countBit1_two": "∀ (e : Nat), Eq (PascalMod2Windows.countBit1 e 2) (ite (Eq e 0) 1 0)",
+      "PascalMod2Windows.countBit0_three": "∀ (e : Nat), Eq (PascalMod2Windows.countBit0 e 3) (ite (instLENat.le e 1) 2 3)",
+      "PascalMod2Windows.countBit1_three": "∀ (e : Nat), Eq (PascalMod2Windows.countBit1 e 3) (ite (instLENat.le e 1) 1 0)",
+      "PascalMod2Windows.pascalWindow_row_two_odd_hasGF4Spectrum": "∀ {c : Nat}, Odd c → ∀ (n : Nat), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 2 c n)",
+      "PascalMod2Windows.pascalWindow_row_three_mod4_hasGF4Spectrum": "∀ {c : Nat},   Eq (instHMod.hMod c 4) 2 → ∀ (n : Nat), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 3 c n)",
+      "PascalMod2Windows.pascalWindow_good_hasGF4Spectrum": "∀ {r c : Nat},   PascalMod2Windows.IsGoodOffsetPair r c →     ∀ (n : Nat), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)",
+      "PascalMod2Windows.countBit0_ge_countBit1": "∀ (e r : Nat), instLENat.le (PascalMod2Windows.countBit1 e r) (PascalMod2Windows.countBit0 e r)",
+      "PascalMod2Windows.countBit0_ge_four_of_ge_seven": "∀ (e r : Nat), instLENat.le 7 r → instLENat.le 4 (PascalMod2Windows.countBit0 e r)",
+      "PascalMod2Windows.countBit0_four": "∀ (e : Nat), Eq (PascalMod2Windows.countBit0 e 4) (ite (instLENat.le e 1) 2 4)",
+      "PascalMod2Windows.countBit0_five": "∀ (e : Nat), Eq (PascalMod2Windows.countBit0 e 5) (ite (instLENat.le e 1) 3 (ite (Eq e 2) 4 5))",
+      "PascalMod2Windows.countBit0_six": "∀ (e : Nat), Eq (PascalMod2Windows.countBit0 e 6) (ite (Eq e 0) 3 (ite (instLENat.le e 2) 4 6))",
+      "PascalMod2Windows.bad_child_of_bad_unequal": "∀ {e r k : Nat},   instLENat.le 2 r →     Not         (PascalMod2Windows.IsGoodOffsetPair r           (instHAdd.hAdd r (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e)))) →       Or         (Not           (PascalMod2Windows.IsGoodOffsetPair (PascalMod2Windows.countBit0 e r)             (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) (instHMul.hMul k (instHPow.hPow 2 e)))))         (Not           (PascalMod2Windows.IsGoodOffsetPair (PascalMod2Windows.countBit1 e r)             (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e)))))",
+      "PascalMod2Windows.bitDeletion_children_le_half": "∀ {e r k j : Nat},   instLENat.le e j →     instLENat.le (instHAdd.hAdd r (instHMul.hMul (instHAdd.hAdd (instHMul.hMul 2 k) 1) (instHPow.hPow 2 e)))         (instHPow.hPow 2 (instHAdd.hAdd j 1)) →       And         (instLENat.le (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) (instHMul.hMul k (instHPow.hPow 2 e)))           (instHPow.hPow 2 j))         (instLENat.le           (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) (instHMul.hMul (instHAdd.hAdd k 1) (instHPow.hPow 2 e)))           (instHPow.hPow 2 j))",
+      "PascalMod2Windows.countBit0_add_mul_period": "∀ (e r t : Nat),   Eq (PascalMod2Windows.countBit0 e (instHAdd.hAdd r (instHMul.hMul t (instHMul.hMul 2 (instHPow.hPow 2 e)))))     (instHAdd.hAdd (PascalMod2Windows.countBit0 e r) (instHMul.hMul t (instHPow.hPow 2 e)))",
+      "PascalMod2Windows.countBit1_add_mul_period": "∀ (e r t : Nat),   Eq (PascalMod2Windows.countBit1 e (instHAdd.hAdd r (instHMul.hMul t (instHMul.hMul 2 (instHPow.hPow 2 e)))))     (instHAdd.hAdd (PascalMod2Windows.countBit1 e r) (instHMul.hMul t (instHPow.hPow 2 e)))",
+      "PascalMod2Windows.countBit0Interval_ge_half": "∀ {e r j : Nat},   instLENat.le e j →     instLENat.le (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 j)) 1)       (PascalMod2Windows.countBit0Interval e r         (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 (instHAdd.hAdd j 1))) 1))",
+      "PascalMod2Windows.countBit1Interval_ge_half": "∀ {e r j : Nat},   instLENat.le e j →     instLENat.le (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 j)) 1)       (PascalMod2Windows.countBit1Interval e r         (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 (instHAdd.hAdd j 1))) 1))",
+      "PascalMod2Windows.exists_eq_of_step_le_one": "∀ (f : Nat → Nat),   Eq (f 0) 0 →     (∀ (n : Nat), instLENat.le (f (instHAdd.hAdd n 1)) (instHAdd.hAdd (f n) 1)) →       ∀ {N m : Nat}, instLENat.le m (f N) → Exists fun n => And (instLENat.le n N) (Eq (f n) m)",
+      "PascalMod2Windows.countBit0Interval_zero": "∀ (e r : Nat), Eq (PascalMod2Windows.countBit0Interval e r 0) 0",
+      "PascalMod2Windows.countBit1Interval_zero": "∀ (e r : Nat), Eq (PascalMod2Windows.countBit1Interval e r 0) 0",
+      "PascalMod2Windows.countBit0Interval_succ_le": "∀ (e r n : Nat),   instLENat.le (PascalMod2Windows.countBit0Interval e r (instHAdd.hAdd n 1))     (instHAdd.hAdd (PascalMod2Windows.countBit0Interval e r n) 1)",
+      "PascalMod2Windows.countBit1Interval_succ_le": "∀ (e r n : Nat),   instLENat.le (PascalMod2Windows.countBit1Interval e r (instHAdd.hAdd n 1))     (instHAdd.hAdd (PascalMod2Windows.countBit1Interval e r n) 1)",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_upper": "∀ (j r c : Nat),   instLENat.le 1 j →     Not (PascalMod2Windows.IsGoodOffsetPair r c) →       instLENat.le r (instHPow.hPow 2 j) →         instLENat.le c (instHPow.hPow 2 j) →           Exists fun n =>             And (instLENat.le 1 n)               (And (instLENat.le n (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 j)) 1))                 (Not (PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n))))",
+      "PascalMod2Windows.pascalWindow_classification_iff": "∀ (r c : Nat),   Iff (∀ (n : Nat), instLENat.le 1 n → PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n))     (PascalMod2Windows.IsGoodOffsetPair r c)",
+      "PascalMod2Windows.countBit0Interval_one_two": "∀ (n : Nat),   Eq (PascalMod2Windows.countBit0Interval 1 2 n)     (instHAdd.hAdd (instHMul.hMul 2 (instHDiv.hDiv n 4)) (instHSub.hSub (instHMod.hMod n 4) 2))",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp_aux": "∀ (j : Nat),   instLENat.le 1 j →     And       (∀ (n : Nat),         instLENat.le 1 n →           instLTNat.lt n (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 j)) 1) →             PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 2 (instHPow.hPow 2 j) n))       (Not         (PascalMod2Windows.HasGF4Spectrum           (PascalMod2Windows.pascalWindow 2 (instHPow.hPow 2 j)             (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 j)) 1))))",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp": "∀ (j r c : Nat),   instLENat.le 1 j →     Or (And (Eq r 2) (Eq c (instHPow.hPow 2 j))) (And (Eq r (instHPow.hPow 2 j)) (Eq c 2)) →       And         (∀ (n : Nat),           instLENat.le 1 n →             instLTNat.lt n (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 j)) 1) →               PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n))         (Not           (PascalMod2Windows.HasGF4Spectrum             (PascalMod2Windows.pascalWindow r c (instHSub.hSub (instHMul.hMul 5 (instHPow.hPow 2 j)) 1))))"
+    },
+    "verify_axiom_queries_count": 177,
+    "trusted_definition_surface": [
+      "PascalMod2Windows.GF4 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.Defs)",
+      "PascalMod2Windows.IsGF4Poly (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.IsGoodOffsetPair (PascalMod2Windows.Defs)",
+      "PascalMod2Windows.allBasisZeroB (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.basisList (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.bitSplitEquiv (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_1 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_12 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_16 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_18 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_2 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_24 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_3 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv._proof_8 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.bitSplitEquiv.match_1 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.countBit0 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.countBit0Interval (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.countBit1 (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.countBit1Interval (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.deleteBit (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.disjointBits (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.disjointBits._f (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.disjointBits.match_1 (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.dotBool (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.dotBool._f (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.dotBool.match_1 (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.evalPolyVecB (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.evalPolyVecB._f (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.evalPolyVecB.match_1 (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.evenOddEquiv (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.evenOddEquiv._proof_1 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.evenOddEquiv._proof_10 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.evenOddEquiv._proof_19 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.evenOddEquiv._proof_2 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.evenOddEquiv._proof_6 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.evenOddEquiv._proof_8 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.evenOddEquiv.match_1 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.insertBit (PascalMod2Windows.BitDeletion)",
+      "PascalMod2Windows.instFactIrreduciblePolynomialZModOfNatNatQuadPoly (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.instFieldGF4 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.iterStepB (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.iterStepB._f (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.iterStepB.match_1 (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.mulVecB (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.omega4 (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.pascalLower (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.pascalMatB (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.pascalRowB (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.pascalWindow (PascalMod2Windows.Defs)",
+      "PascalMod2Windows.polyOfBools (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.polyOfBools._f (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.polyOfBools.match_1 (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.quadPoly (PascalMod2Windows.Bordering)",
+      "PascalMod2Windows.stepGF4B (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.vecOfList (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.xorVecB (PascalMod2Windows.Witnesses)",
+      "PascalMod2Windows.xorVecB._f (PascalMod2Windows.Witnesses)"
+    ],
+    "custom_definition_count": 58,
+    "spec_comparator_checked": 12,
+    "spec_comparator_theorems_checked": 9,
+    "spec_comparator_definitions_checked": 3,
+    "spec_mismatches": []
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd": "∀ (r c n : ℕ) (i j : Fin n), PascalMod2Windows.pascalWindow r c n i j = 1 ↔ Odd ((↑i + ↑j + r + c).choose (↑i + r))",
+      "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4": "∀ {n : ℕ} (M : Matrix (Fin n) (Fin n) (ZMod 2)), PascalMod2Windows.HasGF4Spectrum M ↔ ∀ (K : Type) [inst : Field K] [inst_1 : Algebra (ZMod 2) K] (α : K), (Polynomial.aeval α) M.charpoly = 0 → α ^ 4 = α",
+      "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum": "∀ (n : ℕ), PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 0 0 n)",
+      "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum": "∀ (r c n : ℕ), r ≤ 1 ∨ c ≤ 1 → PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)",
+      "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent": "∀ (r c n : ℕ), r = 0 ∨ c = 0 → (PascalMod2Windows.pascalWindow r c n).det = 1 ∧ (1 + PascalMod2Windows.pascalWindow r c n ^ 3) ^ n = 0",
+      "PascalMod2Windows.pascalWindow_hand_example_0_1_3": "PascalMod2Windows.pascalWindow 0 1 3 = !![1, 1, 1; 0, 1, 0; 1, 0, 0] ∧ (PascalMod2Windows.pascalWindow 0 1 3).charpoly = (Polynomial.X + 1) * (Polynomial.X ^ 2 + Polynomial.X + 1)",
+      "PascalMod2Windows.pascalWindow_classification_iff": "∀ (r c : ℕ), (∀ (n : ℕ), 1 ≤ n → PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)) ↔ PascalMod2Windows.IsGoodOffsetPair r c",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_upper": "∀ (j r c : ℕ), 1 ≤ j → ¬PascalMod2Windows.IsGoodOffsetPair r c → r ≤ 2 ^ j → c ≤ 2 ^ j → ∃ (n : ℕ), 1 ≤ n ∧ n ≤ 5 * 2 ^ j - 1 ∧ ¬PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp": "∀ (j r c : ℕ), 1 ≤ j → r = 2 ∧ c = 2 ^ j ∨ r = 2 ^ j ∧ c = 2 → (∀ (n : ℕ), 1 ≤ n → n < 5 * 2 ^ j - 1 → PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c n)) ∧ ¬PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow r c (5 * 2 ^ j - 1))"
+    },
+    "statement_sha256": {
+      "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd": "cb6e8cb571081e3cae10eb38ec61b391938cc57caa890c435f236d923b0ef2a9",
+      "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4": "bdc0b24fe1d47fa07b3ae2391500361bd0978b736808f4e4b6b7bd74880736a6",
+      "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum": "9db329e78a7850e415acae1e12fea3e63e70eb0a989f872ffe8766f34d4c6186",
+      "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum": "1263ec9db95c4a45436c03869ae430a44785ea76e1d218846d542c9e0ffc906a",
+      "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent": "152c102b57ddb03dbaac37b4ee825322d2295ecde2067dad0b446cdf89b94461",
+      "PascalMod2Windows.pascalWindow_hand_example_0_1_3": "caa3ccc514f910a6d1097e2b0bacbba1c18f6ce279dc5935821ffd86143352cf",
+      "PascalMod2Windows.pascalWindow_classification_iff": "1ea8ac037ebd3b153577cdbd4ec46d5009f558aa4c9e40f3045a076f9e7d2fff",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_upper": "ffc2df45aa38c17027f77ba7e0144125491edac1b2381b813891218dec99b4e4",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp": "d64ea9611176b48dc9c21e74b1fdeff7eea053dbc3ccf4c94ce60252be5408fe"
+    },
+    "binders": {
+      "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd": 5,
+      "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4": 2,
+      "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum": 1,
+      "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum": 4,
+      "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent": 4,
+      "PascalMod2Windows.pascalWindow_hand_example_0_1_3": 0,
+      "PascalMod2Windows.pascalWindow_classification_iff": 2,
+      "PascalMod2Windows.pascalWindow_worst_case_delay_upper": 7,
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp": 5
+    },
+    "witness_coverage": {
+      "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd": "required",
+      "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4": "inapplicable",
+      "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum": "inapplicable",
+      "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum": "required",
+      "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent": "required",
+      "PascalMod2Windows.pascalWindow_hand_example_0_1_3": "inapplicable",
+      "PascalMod2Windows.pascalWindow_classification_iff": "inapplicable",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_upper": "required",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp": "required"
+    },
+    "nonvacuity": {
+      "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd": "∃ (r : ℕ) (c : ℕ) (n : ℕ) (i : Fin n) (j : Fin n), True",
+      "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4": "∃ (n : ℕ) (M : Matrix (Fin n) (Fin n) (ZMod 2)), True",
+      "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum": "∃ (n : ℕ), True",
+      "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum": "∃ (r : ℕ) (c : ℕ) (n : ℕ) (_ : r ≤ 1 ∨ c ≤ 1), True",
+      "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent": "∃ (r : ℕ) (c : ℕ) (n : ℕ) (_ : r = 0 ∨ c = 0), True",
+      "PascalMod2Windows.pascalWindow_hand_example_0_1_3": "True",
+      "PascalMod2Windows.pascalWindow_classification_iff": "∃ (r : ℕ) (c : ℕ), True",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_upper": "∃ (j : ℕ) (r : ℕ) (c : ℕ) (_ : 1 ≤ j) (_ : ¬PascalMod2Windows.IsGoodOffsetPair r c) (_ : r ≤ 2 ^ j) (_ : c ≤ 2 ^ j), True",
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp": "∃ (j : ℕ) (r : ℕ) (c : ℕ) (_ : 1 ≤ j) (_ : r = 2 ∧ c = 2 ^ j ∨ r = 2 ^ j ∧ c = 2), True"
+    },
+    "witnesses": {
+      "PascalMod2Windows.hasGF4Spectrum_iff_roots_in_GF4": [],
+      "PascalMod2Windows.pascalWindow_boundary_hasGF4Spectrum": [
+        "sanity_pascalWindow_boundary_hasGF4Spectrum_nonvacuous"
+      ],
+      "PascalMod2Windows.pascalWindow_classification_iff": [],
+      "PascalMod2Windows.pascalWindow_entry_eq_one_iff_choose_odd": [
+        "sanity_pascalWindow_entry_eq_one_iff_choose_odd_nonvacuous"
+      ],
+      "PascalMod2Windows.pascalWindow_hand_example_0_1_3": [],
+      "PascalMod2Windows.pascalWindow_worst_case_delay_sharp": [
+        "sanity_pascalWindow_worst_case_delay_sharp_nonvacuous"
+      ],
+      "PascalMod2Windows.pascalWindow_worst_case_delay_upper": [
+        "sanity_pascalWindow_worst_case_delay_upper_nonvacuous"
+      ],
+      "PascalMod2Windows.pascalWindow_zero_edge_det_and_nilpotent": [
+        "sanity_pascalWindow_zero_edge_det_and_nilpotent_nonvacuous"
+      ],
+      "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum": []
+    },
+    "surface": [
+      "PascalMod2Windows.pascalWindow",
+      "PascalMod2Windows.HasGF4Spectrum",
+      "PascalMod2Windows.IsGoodOffsetPair"
+    ],
+    "domain_model_surface": [
+      "PascalMod2Windows.pascalWindow",
+      "PascalMod2Windows.HasGF4Spectrum",
+      "PascalMod2Windows.IsGoodOffsetPair"
+    ],
+    "footguns": [
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "modulo_operator",
+        "declaration": "PascalMod2Windows.IsGoodOffsetPair",
+        "details": [
+          "HMod.hMod",
+          "HMod.hMod at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_sharp",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      },
+      {
+        "file": "Challenge",
+        "line": null,
+        "kind": "nat_truncating_sub",
+        "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_upper",
+        "details": [
+          "HSub.hSub at Nat"
+        ],
+        "source": "kernel"
+      }
+    ],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "sanity_pascalWindow_zero_edge_det_and_nilpotent_nonvacuous",
+        "statement": "∃ (r : ℕ) (c : ℕ) (_n : ℕ) (_ : r = 0 ∨ c = 0), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "sanity_pascalWindow_entry_eq_one_iff_choose_odd_nonvacuous",
+        "statement": "∃ (_r : ℕ) (_c : ℕ) (n : ℕ) (_i : Fin n) (_j : Fin n), True"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "sanity_pascalWindow_classification_iff_nonvacuous",
+        "statement": "∃ (_r : ℕ) (_c : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalMod2Windows.HasGF4Spectrum",
+          "PascalMod2Windows.pascalWindow"
+        ],
+        "name": "sanity_hasGF4Spectrum_neg",
+        "statement": "¬PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 2 2 9)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalMod2Windows.IsGoodOffsetPair"
+        ],
+        "name": "sanity_isGoodOffsetPair_neg",
+        "statement": "¬PascalMod2Windows.IsGoodOffsetPair 2 2"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "sanity_pascalWindow_worst_case_delay_sharp_nonvacuous",
+        "statement": "∃ (j : ℕ) (r : ℕ) (c : ℕ) (_ : 1 ≤ j) (_ : r = 2 ∧ c = 2 ^ j ∨ r = 2 ^ j ∧ c = 2), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalMod2Windows.HasGF4Spectrum",
+          "PascalMod2Windows.pascalWindow"
+        ],
+        "name": "sanity_hasGF4Spectrum_pos",
+        "statement": "PascalMod2Windows.HasGF4Spectrum (PascalMod2Windows.pascalWindow 0 1 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalMod2Windows.IsGoodOffsetPair"
+        ],
+        "name": "sanity_pascalWindow_worst_case_delay_upper_nonvacuous",
+        "statement": "∃ (j : ℕ) (r : ℕ) (c : ℕ) (_ : 1 ≤ j) (_ : ¬PascalMod2Windows.IsGoodOffsetPair r c) (_ : r ≤ 2 ^ j) (_ : c ≤ 2 ^ j), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "sanity_pascalWindow_boundary_hasGF4Spectrum_nonvacuous",
+        "statement": "∃ (r : ℕ) (c : ℕ) (_n : ℕ) (_ : r ≤ 1 ∨ c ≤ 1), True"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalMod2Windows.IsGoodOffsetPair"
+        ],
+        "name": "sanity_isGoodOffsetPair_pos",
+        "statement": "PascalMod2Windows.IsGoodOffsetPair 0 5 ∧ PascalMod2Windows.IsGoodOffsetPair 1 4 ∧ PascalMod2Windows.IsGoodOffsetPair 2 3 ∧ PascalMod2Windows.IsGoodOffsetPair 3 6"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "PascalMod2Windows.pascalWindow"
+        ],
+        "name": "sanity_pascalWindow_pos",
+        "statement": "PascalMod2Windows.pascalWindow 0 1 3 0 0 = 1"
+      },
+      {
+        "axioms": [],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "sanity_pascalWindow_zero_zero_hasGF4Spectrum_nonvacuous",
+        "statement": "∃ (_n : ℕ), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "sanity_hasGF4Spectrum_iff_roots_in_GF4_nonvacuous",
+        "statement": "∃ (n : ℕ) (_M : Matrix (Fin n) (Fin n) (ZMod 2)), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalMod2Windows.pascalWindow"
+        ],
+        "name": "sanity_pascalWindow_neg",
+        "statement": "PascalMod2Windows.pascalWindow 0 1 3 1 0 ≠ 1"
+      },
+      {
+        "axioms": [
+          "propext"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "PascalMod2Windows.IsGoodOffsetPair"
+        ],
+        "name": "sanity_isGoodOffsetPair_neg_3_4",
+        "statement": "¬PascalMod2Windows.IsGoodOffsetPair 3 4"
+      }
+    ],
+    "definition_tests": {
+      "affirmative": [
+        "sanity_hasGF4Spectrum_pos",
+        "sanity_isGoodOffsetPair_pos",
+        "sanity_pascalWindow_pos"
+      ],
+      "negative": [
+        "sanity_hasGF4Spectrum_neg",
+        "sanity_isGoodOffsetPair_neg",
+        "sanity_isGoodOffsetPair_neg_3_4",
+        "sanity_pascalWindow_neg"
+      ]
+    }
+  },
+  "reader_copy_rewrites": {
+    "lake-manifest.json": {
+      "source_sha256": "132aae51f967c878edccc61716c0089a3dbbdf8e573777e57c615f7a9b9b2de8",
+      "reader_sha256": "9bef788fd06c6b157b6995c7260d3170e3ba99bc173f8dda0f5acf1569f48915",
+      "reason": "manifest-name-sync"
+    }
+  }
+}
