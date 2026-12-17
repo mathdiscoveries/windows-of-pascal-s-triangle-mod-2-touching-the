@@ -89,25 +89,25 @@
     },
     {
       "path": "PascalMod2Windows/fidelity.json",
-      "source_sha256": "aaa85484acd572965921484c686c56736e8d6581d500405ec9691271181ece29",
+      "source_sha256": "f7a819da2836d04a3689a7ba20e1b88a621a187ce7b94ceefa23aca79bcf3578",
       "source_lines": 201,
-      "reader_sha256": "8723696e4d78bc2081593ad62f743c4df8b361b3bee853607ec9dfabe140c911",
+      "reader_sha256": "428f15573ce29168a1c23e57ac306d4ce3e185a4bbcf539e1536a3bd67c264f8",
       "reader_lines": 129,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "PascalMod2Windows/receipt.json",
-      "source_sha256": "f8c484184051a50c903e944f8873070b047ec7b382c41979e07247e91c58ed21",
-      "source_lines": 1428,
-      "reader_sha256": "2805dfa040559c7fd04206fc927ea7c41756bf3bf438a6a50e8aeb05a69113c7",
+      "source_sha256": "a1754599348fce366959b81a750cb4556fec5d40048dbf0962a6154ff703316e",
+      "source_lines": 1430,
+      "reader_sha256": "872393220a190dbc739279b73624b68fed0f73683ce260d2d7c1368f44693d4f",
       "reader_lines": 1287,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },
     {
       "path": "README.md",
-      "source_sha256": "e0ba5d02e1f07b36a70dc0635bd308ca014ca6fdd787230265bdd5b8a41f199a",
+      "source_sha256": "a8d5f83e1f4f79bb9b16ae752069031d5994bdfe2174685e69f34a689dd4b21d",
       "source_lines": 42,
-      "reader_sha256": "4ed87604a5e1e257fc27ddc20e66292e7faf6405c50b87e86e3daf1a92848fd7",
+      "reader_sha256": "0aa6fac1bc15f227909db088060949cf33b9320a0f9812e6b7147cc1af9a0f42",
       "reader_lines": 44,
       "summary": "reader checksum note added"
     },

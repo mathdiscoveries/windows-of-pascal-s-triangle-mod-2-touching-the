@@ -15,7 +15,7 @@
     "supporting": 168,
     "note": "3 specification definitions and 9 compared theorems audited from the kernel packet; 168 supporting library declarations and proof bodies withheld from this automated assessment."
   },
-  "out_of_scope_note": "None — all 9 claims in the informal claim ledger are compared theorems in Challenge.lean with zero external hypotheses.",
+  "out_of_scope_note": "Independent statement audit only. Challenge.lean has specification placeholders. The proof bodies, 168 supporting declarations, kernel receipt and sources_sha256 preimage were outside the sandbox. I did not replay Lean, verify the proof-only rebind or independently check the historical citation.",
   "claims": [
     {
       "claim_id": "C1",
@@ -39,7 +39,7 @@
     },
     {
       "claim_id": "C3",
-      "informal_statement": "**`PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum` (Unshifted Corner — Bacher–Chapman 2004, Theorem 1.4, Proved Directly in Lean):** For every `n >= 0`, the unshifted Pascal mod-2 matrix `M_{0,0}(n)` has spectrum in `GF(4)`. (Proved completely from scratch in pure-kernel Lean 4 without external hypotheses.)",
+      "informal_statement": "**`PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum` (Unshifted Corner — Splitting Consequence of Bacher–Chapman 2004, Theorem 1.4, Proved Independently in Lean):** For every `n >= 0`, the unshifted Pascal mod-2 matrix `M_{0,0}(n)` has spectrum in `GF(4)` (establishing the unshifted splitting consequence of Bacher–Chapman 2004, Theorem 1.4 while leaving exact factor multiplicities unspecified; proved completely from scratch in pure-kernel Lean 4 without external hypotheses).",
       "lean_theorem": "PascalMod2Windows.pascalWindow_zero_zero_hasGF4Spectrum",
       "lean_statement_sha256": "9db329e78a7850e415acae1e12fea3e63e70eb0a989f872ffe8766f34d4c6186",
       "fidelity": "exact",
@@ -112,17 +112,17 @@
     {
       "declaration": "PascalMod2Windows.IsGoodOffsetPair",
       "kind": "modulo_operator",
-      "justification": "max r c % 4 = 2 is the Nat remainder by the literal 4: nonnegative, no zero divisor, so it is exactly max(r, c) == 2 (mod 4) as in the ledger. Sanity: (3, 6) good, (3, 4) not good."
-    },
-    {
-      "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_upper",
-      "kind": "nat_truncating_sub",
-      "justification": "5 * 2 ^ j - 1 parses as (5 * 2^j) - 1; under hypothesis 1 <= j, 5 * 2^j >= 10, so the Nat value equals the integer 5 * 2^j - 1 >= 9 (it would not truncate even at j = 0)."
+      "justification": "The maximum of two natural offsets has ordinary remainder in {0,1,2,3} modulo the positive literal 4. Equality to 2 is precisely the required congruence within the min = 3 branch. The maximum 6 passes and 4 fails."
     },
     {
       "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_sharp",
       "kind": "nat_truncating_sub",
-      "justification": "Both occurrences of 5 * 2 ^ j - 1 (strict bound on n and the failing size) are (5 * 2^j) - 1 with 5 * 2^j >= 10 under 1 <= j, hence the true integer value; the failing size is >= 9 >= 1, so the failure clause is not the trivial n = 0 case."
+      "justification": "From 1 ≤ j follows 2^j ≥ 2, hence 5·2^j ≥ 10. Both the strict upper limit and the failing size use the same exact natural difference 5·2^j − 1 ≥ 9. Neither occurrence saturates at zero."
+    },
+    {
+      "declaration": "PascalMod2Windows.pascalWindow_worst_case_delay_upper",
+      "kind": "nat_truncating_sub",
+      "justification": "For j ≥ 1 the minuend 5·2^j is at least 10. Subtracting 1 in ℕ gives the integer bound ≥ 9 without truncation, inclusive at the upper end of the existential range."
     }
   ],
   "shipped_source_files": 8
