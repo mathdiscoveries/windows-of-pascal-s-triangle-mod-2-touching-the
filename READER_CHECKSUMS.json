@@ -3,14 +3,6 @@
   "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, the dossier-era `dossier_code_sha256` equals the shipped `per_file_code_signatures[path].code_sha256`. In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
   "files": [
     {
-      "path": "CITATION.cff",
-      "source_sha256": "df8d627db813dba43f91ef79b3fe89c4e6a27cf6ccc58bb5d33c1c56770087a5",
-      "source_lines": 11,
-      "reader_sha256": "3d695629b8d476e26dd456550b56222d895b4370df319acdf0b32ee1b466b6f9",
-      "reader_lines": 12,
-      "summary": "standalone reader metadata export"
-    },
-    {
       "path": "Challenge.lean",
       "source_sha256": "3c6ddaab0ad82d9c249b36a67085b85443a14235f1f59d1a076759cf13d2d2a8",
       "source_lines": 75,
@@ -91,7 +83,7 @@
       "path": "PascalMod2Windows/fidelity.json",
       "source_sha256": "f7a819da2836d04a3689a7ba20e1b88a621a187ce7b94ceefa23aca79bcf3578",
       "source_lines": 201,
-      "reader_sha256": "428f15573ce29168a1c23e57ac306d4ce3e185a4bbcf539e1536a3bd67c264f8",
+      "reader_sha256": "8d9aa6a600e833db959193a6817c06dfa33d09f25faf70246d931dec68655ff2",
       "reader_lines": 129,
       "summary": "standalone reader metadata export; shipped source digests recomputed"
     },

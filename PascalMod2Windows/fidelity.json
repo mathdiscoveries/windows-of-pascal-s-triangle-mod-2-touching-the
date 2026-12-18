@@ -15,7 +15,7 @@
     "supporting": 168,
     "note": "3 specification definitions and 9 compared theorems audited from the kernel packet; 168 supporting library declarations and proof bodies withheld from this automated assessment."
   },
-  "out_of_scope_note": "Independent statement audit only. Challenge.lean has specification placeholders. The proof bodies, 168 supporting declarations, kernel receipt and sources_sha256 preimage were outside the sandbox. I did not replay Lean, verify the proof-only rebind or independently check the historical citation.",
+  "out_of_scope_note": "Statement audit only. Challenge.lean has specification placeholders. The proof bodies, 168 supporting declarations, kernel receipt and sources_sha256 preimage were outside the sandbox. I did not replay Lean, verify the proof-only rebind or independently check the historical citation.",
   "claims": [
     {
       "claim_id": "C1",
