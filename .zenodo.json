@@ -21,6 +21,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.25489543",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the",
       "relation": "isSupplementTo",
       "resource_type": "other"

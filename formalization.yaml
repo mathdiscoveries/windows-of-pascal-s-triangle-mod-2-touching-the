@@ -18,9 +18,9 @@ sources:
   - title: "Windows of Pascal's triangle mod 2 touching the first two rows have spectrum in GF(4)"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the"
+    id: "https://doi.org/10.5281/zenodo.25489543"
     type: paper
-    location: "https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the"
+    location: "https://doi.org/10.5281/zenodo.25489543"
     relationship: formalizes
     author_endorsement: participated
     note: "Archive record and companion claim ledger (https://mathdiscoveries.org/results/windows-of-pascal-s-triangle-mod-2-touching-the) stating all 9 compared Lean 4 theorems (177 library theorems and lemmas explicitly listed in PascalMod2Windows/Verify.lean) in pure-kernel Lean 4.35 + Mathlib (zero sorry in Solution.lean and the proved library while Challenge.lean intentionally holds 9 sorry specification stubs, zero native_decide, zero external hypotheses, standard axioms only). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
